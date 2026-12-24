@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Studio Vault · فحص صلاحية الوصول مع كل طلب ملف | VerisMetric</title>
+  <meta name="description" content="ماذا يحدث إذا احتفظ المراجع بمرجع ملف بعد سحب الصلاحية؟ قارن بين مؤسستين تجريبيتين ثم أزل صلاحية مراجع North وراقب نتيجة الطلب التالي.">
+  <link rel="canonical" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/tenant-file-access/">
+  <link rel="alternate" hreflang="en" href="https://ethanchen7vm.github.io/ethanchen7vm/tenant-file-access/">
+  <link rel="alternate" hreflang="ar" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/tenant-file-access/">
+  <link rel="alternate" hreflang="x-default" href="https://ethanchen7vm.github.io/ethanchen7vm/tenant-file-access/">
+  <link rel="icon" type="image/svg+xml" href="/ethanchen7vm/assets/art/mark.svg">
+  <meta name="theme-color" content="#07162b">
+  <meta property="og:title" content="Studio Vault · فحص صلاحية الوصول مع كل طلب ملف | VerisMetric">
+  <meta property="og:description" content="ماذا يحدث إذا احتفظ المراجع بمرجع ملف بعد سحب الصلاحية؟ قارن بين مؤسستين تجريبيتين ثم أزل صلاحية مراجع North وراقب نتيجة الطلب التالي.">
+  <meta property="og:url" content="https://ethanchen7vm.github.io/ethanchen7vm/ar/tenant-file-access/">
+  <meta property="og:site_name" content="Ethan at VerisMetric">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:image" content="https://ethanchen7vm.github.io/ethanchen7vm/assets/art/share-tenant-file-access.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/ethanchen7vm/assets/style.css">
+  <script type="module" src="/ethanchen7vm/assets/client.mjs"></script>
+</head>
+<body class="vb-shell">
+  <a class="vb-skip" href="#content">انتقل إلى المحتوى</a>
+  <header class="vb-shell-top">
+    <div class="vb-wrap">
+      <a class="vb-wordmark" href="/ethanchen7vm/ar/" dir="ltr"><img src="/ethanchen7vm/assets/art/mark.svg" alt="" width="36" height="36">VerisMetric</a>
+      <nav aria-label="التنقل الرئيسي">
+        <a href="/ethanchen7vm/ar/#cases">المشاريع</a>
+        <a href="https://github.com/ethanchen7vm">GitHub</a>
+        <a data-other-lang rel="alternate" hreflang="en" lang="en" dir="auto" href="/ethanchen7vm/tenant-file-access/">English</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content"><div class="vb-book" data-book dir="rtl"><section class="vb-dark vb-case" style="--vb-accent:#c6b4ff">
+      <div class="vb-wrap">
+        <nav class="vb-crumb" aria-label="مسار التنقل">
+          <a href="/ethanchen7vm/ar/#cases"><svg aria-hidden="true" class="vb-icon vb-grid" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> المشاريع</a><span>/</span>
+          <a href="/ethanchen7vm/ar/?track=repair#cases">إصلاح تطبيقات الذكاء الاصطناعي</a>
+          <span>/</span><bdi dir="ltr">06</bdi>
+        </nav>
+        <div class="vb-hero-layout">
+          <div class="vb-hero-copy">
+            <span class="vb-kicker"><i></i><bdi dir="ltr">Studio Vault</bdi></span>
+            <h1>فحص صلاحية الوصول مع كل طلب ملف</h1><p>ماذا يحدث إذا احتفظ المراجع بمرجع ملف بعد سحب الصلاحية؟ قارن بين مؤسستين تجريبيتين ثم أزل صلاحية مراجع North وراقب نتيجة الطلب التالي.</p>
+            <div class="vb-actions ">
+      <a class="vb-button vb-bright" data-vm-track="work_demo" data-vm-location="tenant-file-access" href="https://ethanchen7vm.github.io/tenant-file-access/"><svg aria-hidden="true" class="vb-icon vb-play" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l14-8z"/></svg> جرّب المحاكاة</a>
+      <a class="vb-button vb-outline" href="https://github.com/ethanchen7vm/tenant-file-access" data-vm-track="work_source" data-vm-location="tenant-file-access"><svg aria-hidden="true" class="vb-icon vb-code" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg> الكود المصدري</a>
+    </div>
+          </div>
+          <div class="vb-case-art">
+            <a href="#viewer" aria-label="شاهد اللقطات المشروحة">
+              <img src="/ethanchen7vm/assets/art/tenant-file-access.svg" width="1280" height="578" alt="" fetchpriority="high">
+            </a>
+            <span>من 6 ملفات إلى صفر بعد سحب الصلاحية</span>
+          </div>
+        </div>
+        <div class="vb-under">
+          <bdi dir="ltr">Node.js · SQLite</bdi>
+          <a href="#viewer">7 لقطات <svg aria-hidden="true" class="vb-icon vb-down" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a href="#verification">التحقّق <svg aria-hidden="true" class="vb-icon vb-down" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="vb-wrap vb-viewer" id="viewer" data-viewer>
+      <div class="vb-section-title"><div><span class="vb-kicker">٠١ &nbsp; / &nbsp; جولة مصوّرة</span><h2>تتبّع خطوات التفاعل.</h2></div></div>
+      <div class="vb-gallery">
+        <div class="vb-toolbar">
+          <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ 07</span></span>
+          <div class="vb-controls vb-js">
+            <button type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> قارن</button>
+            <button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
+            <button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+          </div>
+          <a class="vb-full" href="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" data-open><svg aria-hidden="true" class="vb-icon vb-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg> تكبير</a>
+        </div>
+        <figure class="vb-solo" data-solo>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" data-open><img src="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" alt="تبدأ مؤسسة North بستة ملفات تجريبية ومسؤول يملك صلاحية إزالة المراجع." width="1440" height="1114" fetchpriority="high"><span class="vb-more-image" hidden>اعرض اللقطة كاملة <svg aria-hidden="true" class="vb-icon vb-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></a>
+          <figcaption aria-live="polite" aria-atomic="true"><strong>مسؤول North</strong><span>تبدأ مؤسسة North بستة ملفات تجريبية ومسؤول يملك صلاحية إزالة المراجع.</span></figcaption>
+        </figure>
+        <div class="vb-pair" data-pair hidden><figure>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/tenant-file-access/media/before.png" data-zoom="before"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/before.png" alt="تظهر للمراجع رسالة منع الوصول وتختفي جميع الملفات." width="1440" height="980" loading="lazy"></a>
+          <figcaption><strong>سحب الصلاحية</strong><span>تظهر للمراجع رسالة منع الوصول وتختفي جميع الملفات.</span></figcaption>
+        </figure><figure>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/tenant-file-access/media/after.png" data-zoom="after"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/after.png" alt="تُظهر إعادة العضوية ملفات North دون منح المراجع حق الرفع." width="1440" height="1114" loading="lazy"></a>
+          <figcaption><strong>استعادة الصلاحية</strong><span>تُظهر إعادة العضوية ملفات North دون منح المراجع حق الرفع.</span></figcaption>
+        </figure></div>
+        <nav class="vb-rail" aria-label="جميع اللقطات المشروحة"><a class="vb-thumb" id="frame-overview" data-frame="overview" data-text="تبدأ مؤسسة North بستة ملفات تجريبية ومسؤول يملك صلاحية إزالة المراجع." href="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" aria-current="step">
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" alt="" width="1440" height="1114" loading="lazy"></span>
+      <span><small><bdi dir="ltr">01</bdi></small> <strong>مسؤول North</strong></span>
+    </a><a class="vb-thumb" id="frame-reviewer" data-frame="reviewer" data-text="يمكن للمراجع تنزيل ملفات North ولا تتاح له أدوات الرفع." href="https://ethanchen7vm.github.io/tenant-file-access/media/reviewer.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/reviewer.png" alt="" width="1440" height="1114" loading="lazy"></span>
+      <span><small><bdi dir="ltr">02</bdi></small> <strong>قراءة فقط</strong></span>
+    </a><a class="vb-thumb" id="frame-before" data-frame="before" data-text="تظهر للمراجع رسالة منع الوصول وتختفي جميع الملفات." href="https://ethanchen7vm.github.io/tenant-file-access/media/before.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/before.png" alt="" width="1440" height="980" loading="lazy"></span>
+      <span><small><bdi dir="ltr">03</bdi></small> <strong>سحب الصلاحية</strong></span>
+    </a><a class="vb-thumb" id="frame-after" data-frame="after" data-text="تُظهر إعادة العضوية ملفات North دون منح المراجع حق الرفع." href="https://ethanchen7vm.github.io/tenant-file-access/media/after.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/after.png" alt="" width="1440" height="1114" loading="lazy"></span>
+      <span><small><bdi dir="ltr">04</bdi></small> <strong>استعادة الصلاحية</strong></span>
+    </a><a class="vb-thumb" id="frame-arabic" data-frame="arabic" data-text="تظهر في الواجهة العربية سجلات South الستة ويظل الملف الجديد الخاص بمؤسسة North خارجها." href="https://ethanchen7vm.github.io/tenant-file-access/media/arabic.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/arabic.png" alt="" width="1440" height="1114" loading="lazy"></span>
+      <span><small><bdi dir="ltr">05</bdi></small> <strong>واجهة South بالعربية</strong></span>
+    </a><a class="vb-thumb" id="frame-guest" data-frame="guest" data-text="لا يرتبط الضيف بمؤسسة ولا تظهر له ملفات. يتحقق الاختبار المحلي من الحالة نفسها." href="https://ethanchen7vm.github.io/tenant-file-access/media/guest.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/guest.png" alt="" width="1440" height="980" loading="lazy"></span>
+      <span><small><bdi dir="ltr">06</bdi></small> <strong>الضيف</strong></span>
+    </a><a class="vb-thumb" id="frame-mobile" data-frame="mobile" data-text="تُرتّب قائمة الملفات واختيار الدور وأداة الرفع على شاشة جوال مسؤول South." href="https://ethanchen7vm.github.io/tenant-file-access/media/mobile.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/tenant-file-access/media/mobile.png" alt="" width="390" height="1801" loading="lazy"></span>
+      <span><small><bdi dir="ltr">07</bdi></small> <strong>التخطيط العربي على الجوال</strong></span>
+    </a></nav>
+      </div>
+      <details class="vb-transcript"><summary>جميع اللقطات وشروحها <span dir="ltr">(7)</span></summary><ol><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png">مسؤول North <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>تبدأ مؤسسة North بستة ملفات تجريبية ومسؤول يملك صلاحية إزالة المراجع.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/reviewer.png">قراءة فقط <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>يمكن للمراجع تنزيل ملفات North ولا تتاح له أدوات الرفع.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/before.png">سحب الصلاحية <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>تظهر للمراجع رسالة منع الوصول وتختفي جميع الملفات.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/after.png">استعادة الصلاحية <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>تُظهر إعادة العضوية ملفات North دون منح المراجع حق الرفع.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/arabic.png">واجهة South بالعربية <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>تظهر في الواجهة العربية سجلات South الستة ويظل الملف الجديد الخاص بمؤسسة North خارجها.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/guest.png">الضيف <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>لا يرتبط الضيف بمؤسسة ولا تظهر له ملفات. يتحقق الاختبار المحلي من الحالة نفسها.</p></li><li><a href="https://ethanchen7vm.github.io/tenant-file-access/media/mobile.png">التخطيط العربي على الجوال <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>تُرتّب قائمة الملفات واختيار الدور وأداة الرفع على شاشة جوال مسؤول South.</p></li></ol></details>
+      <dialog class="vb-modal" aria-labelledby="vb-modal-heading">
+        <div class="vb-modal-top">
+          <strong id="vb-modal-heading">مسؤول North</strong>
+          <button type="button" data-actual aria-pressed="false" aria-label="100% · الحجم الأصلي"><svg aria-hidden="true" class="vb-icon vb-zoom" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5M6 10h8M10 6v8M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg> <bdi dir="ltr">100%</bdi></button>
+          <a data-raw href="https://ethanchen7vm.github.io/tenant-file-access/media/overview.png" aria-label="افتح الصورة الأصلية"><svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <button type="button" data-close autofocus aria-label="إغلاق"><svg aria-hidden="true" class="vb-icon vb-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+        </div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="لقطة الشاشة" dir="ltr"><img alt=""></div>
+        <div class="vb-modal-bottom"><button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
+          <p role="status"></p><button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button></div>
+      </dialog>
+    </section><section class="vb-wrap vb-notes">
+      <div class="vb-section-title"><div><span class="vb-kicker">٠٢ &nbsp; / &nbsp; التنفيذ</span><h2>تفاصيل الإصلاح.</h2></div></div>
+      <div class="vb-note-layout">
+        <div class="vb-explain">
+          <h3>القرار الهندسي</h3><p>تحدد الخدمة المحلية الدور والمؤسسة في كل طلب. تفحص العضوية الحالية ثم تقرأ الملف باستخدام معرّفه والمؤسسة معًا. يستطيع المسؤول إضافة إصدار، ويقتصر وصول المراجع على مجموعة مؤسسته ما دامت العضوية سارية.</p>
+          <h3>كيف يعمل الحل</h3><p>يتحقق مسارا المجلد والملف من العضوية في كل طلب. يجب أن ينتمي الملف إلى المؤسسة الحالية وأن تظل صلاحية المراجع سارية حتى مع معرفة رقم الملف. الأدوار هنا للتجربة.</p>
+        </div>
+        <div class="vb-source">
+          <div><svg aria-hidden="true" class="vb-icon vb-code" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg> <bdi dir="ltr">service.mjs</bdi> <small dir="ltr">L54-L61</small></div>
+          <pre tabindex="0" aria-label="مقتطف من الكود" dir="ltr"><code>// Re-read membership on every list and download, including existing links.
+const revoked = get(&#39;SELECT revoked FROM reviewers WHERE id=1&#39;).revoked
+const allowed = !!org &amp;&amp; !(user === &#39;review&#39; &amp;&amp; revoked)
+if (action === &#39;file&#39;) {
+  const row = allowed &amp;&amp; get(&#39;SELECT title,body FROM files WHERE org=? AND id=?&#39;, org, id)
+  if (!row) fail(&#39;Access denied&#39;, 403)
+  return { title: row.title, data: Buffer.from(row.body).toString(&#39;base64&#39;) }
+}</code></pre>
+          <a href="https://github.com/ethanchen7vm/tenant-file-access/blob/main/service.mjs#L54-L61">افتح هذه الأسطر على GitHub <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="vb-wrap vb-notes" id="verification">
+      <div class="vb-section-title"><div><span class="vb-kicker">٠٣ &nbsp; / &nbsp; التحقّق</span><h2>اختبر النتيجة بنفسك.</h2></div></div>
+      <div class="vb-note-layout">
+        <div class="vb-explain"><h3>جرّب هذه الخطوات</h3><p>اقرأ ملفًا بصلاحية المراجع ثم انتقل إلى مسؤول North واسحب الصلاحية. ارجع إلى حساب المراجع لترى قائمة فارغة. يعيد اختبار الخادم طلب الملف بالمعرّف السابق ويتحقق من رفضه. تعيد العضوية المستعادة حق القراءة.</p>
+          <h3>حدود هذا المثال</h3><p>الهويات تجريبية ويمكن تبديلها. تشرح المحاكاة الخطوات وتختبر الخدمة المحلية قرارات الوصول في SQLite دون نظام تسجيل دخول. لا يؤدي سحب الصلاحية إلى حذف نسخ سبق تنزيلها.</p>
+        </div>
+        <aside class="vb-proof">
+          <div><svg aria-hidden="true" class="vb-icon vb-tick" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l6 6 12-12"/></svg> <bdi dir="ltr">12</bdi> فحصًا مسجّلًا في المتصفح</div>
+          <a href="https://github.com/ethanchen7vm/tenant-file-access#verification">التشغيل محليًا <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <a href="https://github.com/ethanchen7vm/tenant-file-access/blob/main/test.mjs">اختبار Playwright <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <a href="https://github.com/ethanchen7vm/tenant-file-access/blob/main/evidence/checks.json">نتائج الاختبارات <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><a href="https://github.com/ethanchen7vm/tenant-file-access/blob/main/service.test.mjs">اختبار خدمة SQLite <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          
+        </aside>
+      </div>
+    </section>
+    <section class="vb-wrap vb-next">
+      <a class="vb-button vb-blue" href="mailto:ethan@verismetric.com?subject=Studio%20Vault%20%7C%20VerisMetric">تواصل مع إيثان <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+      <a class="vb-text" href="/ethanchen7vm/ar/#cases"><svg aria-hidden="true" class="vb-icon vb-grid" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> كل المشاريع</a>
+      <a class="vb-text" href="/ethanchen7vm/ar/stripe-fulfillment-ledger/">التالي &nbsp; <bdi dir="ltr">Export Desk</bdi> <svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></a>
+    </section></div></main>
+  <footer class="vb-shell-foot">
+    <div class="vb-wrap"><span>إيثان في VerisMetric · أمثلة هندسية مستقلة</span>
+      <nav aria-label="التواصل والكود">
+        <a href="https://github.com/ethanchen7vm/ethanchen7vm/tree/main/gallery">كود الموقع</a>
+        <a href="mailto:ethan@verismetric.com" dir="ltr">ethan@verismetric.com</a>
+      </nav>
+    </div>
+  </footer>
+</body></html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Field Notes · Guide a reader through two form errors | VerisMetric</title>
+  <meta name="description" content="A workshop signup already contains a valid name. The remaining work is an email and a seat count. The error summary should identify both, take the user to either field and shrink as each problem is fixed.">
+  <link rel="canonical" href="https://ethanchen7vm.github.io/ethanchen7vm/accessible-form-recovery/">
+  <link rel="alternate" hreflang="en" href="https://ethanchen7vm.github.io/ethanchen7vm/accessible-form-recovery/">
+  <link rel="alternate" hreflang="ar" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/accessible-form-recovery/">
+  <link rel="alternate" hreflang="x-default" href="https://ethanchen7vm.github.io/ethanchen7vm/accessible-form-recovery/">
+  <link rel="icon" type="image/svg+xml" href="/ethanchen7vm/assets/art/mark.svg">
+  <meta name="theme-color" content="#07162b">
+  <meta property="og:title" content="Field Notes · Guide a reader through two form errors | VerisMetric">
+  <meta property="og:description" content="A workshop signup already contains a valid name. The remaining work is an email and a seat count. The error summary should identify both, take the user to either field and shrink as each problem is fixed.">
+  <meta property="og:url" content="https://ethanchen7vm.github.io/ethanchen7vm/accessible-form-recovery/">
+  <meta property="og:site_name" content="Ethan at VerisMetric">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://ethanchen7vm.github.io/ethanchen7vm/assets/art/share-accessible-form-recovery.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/ethanchen7vm/assets/style.css">
+  <script type="module" src="/ethanchen7vm/assets/client.mjs"></script>
+</head>
+<body class="vb-shell">
+  <a class="vb-skip" href="#content">Skip to content</a>
+  <header class="vb-shell-top">
+    <div class="vb-wrap">
+      <a class="vb-wordmark" href="/ethanchen7vm/" dir="ltr"><img src="/ethanchen7vm/assets/art/mark.svg" alt="" width="36" height="36">VerisMetric</a>
+      <nav aria-label="Main navigation">
+        <a href="/ethanchen7vm/#cases">Projects</a>
+        <a href="https://github.com/ethanchen7vm">GitHub</a>
+        <a data-other-lang rel="alternate" hreflang="ar" lang="ar" dir="auto" href="/ethanchen7vm/ar/accessible-form-recovery/">العربية</a>
+      </nav>
+    </div>
+  </header>
+  <main id="content"><div class="vb-book" data-book dir="ltr"><section class="vb-dark vb-case" style="--vb-accent:#66ebc6">
+      <div class="vb-wrap">
+        <nav class="vb-crumb" aria-label="Breadcrumb">
+          <a href="/ethanchen7vm/#cases"><svg aria-hidden="true" class="vb-icon vb-grid" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> Projects</a><span>/</span>
+          <a href="/ethanchen7vm/?track=accessibility#cases">Accessibility</a>
+          <span>/</span><bdi dir="ltr">10</bdi>
+        </nav>
+        <div class="vb-hero-layout">
+          <div class="vb-hero-copy">
+            <span class="vb-kicker"><i></i><bdi dir="ltr">Field Notes</bdi></span>
+            <h1>Guide a reader through two form errors</h1><p>A workshop signup already contains a valid name. The remaining work is an email and a seat count. The error summary should identify both, take the user to either field and shrink as each problem is fixed.</p>
+            <div class="vb-actions ">
+      <a class="vb-button vb-bright" data-vm-track="work_demo" data-vm-location="accessible-form-recovery" href="https://ethanchen7vm.github.io/accessible-form-recovery/"><svg aria-hidden="true" class="vb-icon vb-play" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16l14-8z"/></svg> Live demo</a>
+      <a class="vb-button vb-outline" href="https://github.com/ethanchen7vm/accessible-form-recovery" data-vm-track="work_source" data-vm-location="accessible-form-recovery"><svg aria-hidden="true" class="vb-icon vb-code" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg> Source code</a>
+    </div>
+          </div>
+          <div class="vb-case-art">
+            <a href="#viewer" aria-label="See annotated screenshots">
+              <img src="/ethanchen7vm/assets/art/accessible-form-recovery.svg" width="1280" height="578" alt="" fetchpriority="high">
+            </a>
+            <span>2 errors → 1 → 0</span>
+          </div>
+        </div>
+        <div class="vb-under">
+          <bdi dir="ltr">HTML forms · Playwright · axe-core</bdi>
+          <a href="#viewer">7 screens <svg aria-hidden="true" class="vb-icon vb-down" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+          <a href="#verification">Verification <svg aria-hidden="true" class="vb-icon vb-down" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="vb-wrap vb-viewer" id="viewer" data-viewer>
+      <div class="vb-section-title"><div><span class="vb-kicker">01 &nbsp; / &nbsp; Walkthrough</span><h2>Follow the interaction.</h2></div></div>
+      <div class="vb-gallery">
+        <div class="vb-toolbar">
+          <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ 07</span></span>
+          <div class="vb-controls vb-js">
+            <button type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> Compare</button>
+            <button type="button" data-back aria-label="Previous screen"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
+            <button type="button" data-forward aria-label="Next screen"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
+          </div>
+          <a class="vb-full" href="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" data-open><svg aria-hidden="true" class="vb-icon vb-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg> Enlarge</a>
+        </div>
+        <figure class="vb-solo" data-solo>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" data-open><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" alt="The sample name is valid. Submit once to reveal the two corrections." width="1440" height="991" fetchpriority="high"><span class="vb-more-image" hidden>Open full height <svg aria-hidden="true" class="vb-icon vb-open" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></span></a>
+          <figcaption aria-live="polite" aria-atomic="true"><strong>Sample form</strong><span>The sample name is valid. Submit once to reveal the two corrections.</span></figcaption>
+        </figure>
+        <div class="vb-pair" data-pair hidden><figure>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/accessible-form-recovery/media/before.png" data-zoom="before"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/before.png" alt="The comparison gives one generic error without identifying the fields." width="1440" height="1051" loading="lazy"></a>
+          <figcaption><strong>Generic message</strong><span>The comparison gives one generic error without identifying the fields.</span></figcaption>
+        </figure><figure>
+          <a class="vb-frame-image" href="https://ethanchen7vm.github.io/accessible-form-recovery/media/after.png" data-zoom="after"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/after.png" alt="The summary receives focus. Two actionable links name the fields and describe the corrections." width="1440" height="1032" loading="lazy"></a>
+          <figcaption><strong>Linked summary</strong><span>The summary receives focus. Two actionable links name the fields and describe the corrections.</span></figcaption>
+        </figure></div>
+        <nav class="vb-rail" aria-label="All annotated screenshots"><a class="vb-thumb" id="frame-overview" data-frame="overview" data-text="The sample name is valid. Submit once to reveal the two corrections." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" aria-current="step">
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" alt="" width="1440" height="991" loading="lazy"></span>
+      <span><small><bdi dir="ltr">01</bdi></small> <strong>Sample form</strong></span>
+    </a><a class="vb-thumb" id="frame-before" data-frame="before" data-text="The comparison gives one generic error without identifying the fields." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/before.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/before.png" alt="" width="1440" height="1051" loading="lazy"></span>
+      <span><small><bdi dir="ltr">02</bdi></small> <strong>Generic message</strong></span>
+    </a><a class="vb-thumb" id="frame-after" data-frame="after" data-text="The summary receives focus. Two actionable links name the fields and describe the corrections." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/after.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/after.png" alt="" width="1440" height="1032" loading="lazy"></span>
+      <span><small><bdi dir="ltr">03</bdi></small> <strong>Linked summary</strong></span>
+    </a><a class="vb-thumb" id="frame-focus" data-frame="focus" data-text="Following the first link moves focus directly to the email input and connects its inline error." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/focus.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/focus.png" alt="" width="1440" height="1032" loading="lazy"></span>
+      <span><small><bdi dir="ltr">04</bdi></small> <strong>Jump to email</strong></span>
+    </a><a class="vb-thumb" id="frame-oneleft" data-frame="oneleft" data-text="The valid email stays in place. The remaining link targets the number of places." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/oneleft.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/oneleft.png" alt="" width="1440" height="991" loading="lazy"></span>
+      <span><small><bdi dir="ltr">05</bdi></small> <strong>One remaining</strong></span>
+    </a><a class="vb-thumb" id="frame-success" data-frame="success" data-text="The local confirmation names Sam Lee and three places. The entered values are still visible." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/success.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/success.png" alt="" width="1440" height="991" loading="lazy"></span>
+      <span><small><bdi dir="ltr">06</bdi></small> <strong>Preview ready</strong></span>
+    </a><a class="vb-thumb" id="frame-mobile" data-frame="mobile" data-text="After Reset the default example can be tried again on a phone." href="https://ethanchen7vm.github.io/accessible-form-recovery/media/mobile.png" >
+      <span class="vb-thumb-img"><img src="https://ethanchen7vm.github.io/accessible-form-recovery/media/mobile.png" alt="" width="390" height="1199" loading="lazy"></span>
+      <span><small><bdi dir="ltr">07</bdi></small> <strong>Mobile summary</strong></span>
+    </a></nav>
+      </div>
+      <details class="vb-transcript"><summary>All screenshots and captions <span dir="ltr">(7)</span></summary><ol><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png">Sample form <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>The sample name is valid. Submit once to reveal the two corrections.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/before.png">Generic message <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>The comparison gives one generic error without identifying the fields.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/after.png">Linked summary <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>The summary receives focus. Two actionable links name the fields and describe the corrections.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/focus.png">Jump to email <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>Following the first link moves focus directly to the email input and connects its inline error.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/oneleft.png">One remaining <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>The valid email stays in place. The remaining link targets the number of places.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/success.png">Preview ready <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>The local confirmation names Sam Lee and three places. The entered values are still visible.</p></li><li><a href="https://ethanchen7vm.github.io/accessible-form-recovery/media/mobile.png">Mobile summary <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a><p>After Reset the default example can be tried again on a phone.</p></li></ol></details>
+      <dialog class="vb-modal" aria-labelledby="vb-modal-heading">
+        <div class="vb-modal-top">
+          <strong id="vb-modal-heading">Sample form</strong>
+          <button type="button" data-actual aria-pressed="false" aria-label="100% · Actual size"><svg aria-hidden="true" class="vb-icon vb-zoom" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17l5 5M6 10h8M10 6v8M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/></svg> <bdi dir="ltr">100%</bdi></button>
+          <a data-raw href="https://ethanchen7vm.github.io/accessible-form-recovery/media/overview.png" aria-label="Open original image"><svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <button type="button" data-close autofocus aria-label="Close"><svg aria-hidden="true" class="vb-icon vb-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+        </div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="Screenshot" dir="ltr"><img alt=""></div>
+        <div class="vb-modal-bottom"><button type="button" data-back aria-label="Previous screen"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
+          <p role="status"></p><button type="button" data-forward aria-label="Next screen"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button></div>
+      </dialog>
+    </section><section class="vb-wrap vb-notes">
+      <div class="vb-section-title"><div><span class="vb-kicker">02 &nbsp; / &nbsp; Implementation</span><h2>Inside the fix.</h2></div></div>
+      <div class="vb-note-layout">
+        <div class="vb-explain">
+          <h3>The decision</h3><p>One validation pass produces the summary links, field descriptions and invalid states. The summary receives focus on an unsuccessful submit. Editing a field removes its resolved error while preserving the places hint and values elsewhere in the form.</p>
+          <h3>Why it works</h3><p>An invalid field can need a hint and an error at the same time. Build its description from both IDs, and regenerate the error links from the remaining invalid controls after each edit.</p>
+        </div>
+        <div class="vb-source">
+          <div><svg aria-hidden="true" class="vb-icon vb-code" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg> <bdi dir="ltr">web/app.js</bdi> <small dir="ltr">L33-L43</small></div>
+          <pre tabindex="0" aria-label="Source excerpt" dir="ltr"><code>const help = id === &#39;places&#39; ? [&#39;hint&#39;] : []
+if (message) {
+  el.setAttribute(&#39;aria-invalid&#39;, &#39;true&#39;)
+  help.push(msg.id)
+  const link = document.createElement(&#39;a&#39;)
+  link.href = &#39;#&#39; + id
+  link.textContent = el.labels[0].textContent + &#39; — &#39; + message
+  link.onclick = (e) =&gt; {
+    e.preventDefault()
+    el.focus()
+  }</code></pre>
+          <a href="https://github.com/ethanchen7vm/accessible-form-recovery/blob/main/web/app.js#L33-L43">Open these lines on GitHub <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="vb-wrap vb-notes" id="verification">
+      <div class="vb-section-title"><div><span class="vb-kicker">03 &nbsp; / &nbsp; Verification</span><h2>Check it yourself.</h2></div></div>
+      <div class="vb-note-layout">
+        <div class="vb-explain"><h3>Try this sequence</h3><p>Submit the sample as it is. Follow the first link with Tab and Enter, then enter sam@example.org. Follow the remaining link and enter 3. Submit again. The preview must still contain Sam Lee and the corrected fields must remain populated.</p>
+          <h3>What this example covers</h3><p>The exercise checks email syntax and accepts one to four places. No booking or form submission leaves the page. A person using a screen reader still needs to assess the wording and announcement order.</p>
+        </div>
+        <aside class="vb-proof">
+          <div><svg aria-hidden="true" class="vb-icon vb-tick" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l6 6 12-12"/></svg> <bdi dir="ltr">12</bdi> recorded browser checks</div>
+          <a href="https://github.com/ethanchen7vm/accessible-form-recovery#verification">Install and run locally <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <a href="https://github.com/ethanchen7vm/accessible-form-recovery/blob/main/test.mjs">Playwright test <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <a href="https://github.com/ethanchen7vm/accessible-form-recovery/blob/main/evidence/checks.json">Recorded results <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+          <a href="https://ethanchen7vm.github.io/accessible-form-recovery/?baseline=1">Reproduce the original fault <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+        </aside>
+      </div>
+    </section>
+    <section class="vb-wrap vb-next">
+      <a class="vb-button vb-blue" href="mailto:ethan@verismetric.com?subject=Field%20Notes%20%7C%20VerisMetric">Contact Ethan <svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
+      <a class="vb-text" href="/ethanchen7vm/#cases"><svg aria-hidden="true" class="vb-icon vb-grid" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> All projects</a>
+      <a class="vb-text" href="/ethanchen7vm/accessible-upload-status/">Next &nbsp; <bdi dir="ltr">Relay</bdi> <svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></a>
+    </section></div></main>
+  <footer class="vb-shell-foot">
+    <div class="vb-wrap"><span>Ethan at VerisMetric · Independent engineering examples</span>
+      <nav aria-label="Contact and source">
+        <a href="https://github.com/ethanchen7vm/ethanchen7vm/tree/main/gallery">Portfolio source</a>
+        <a href="mailto:ethan@verismetric.com" dir="ltr">ethan@verismetric.com</a>
+      </nav>
+    </div>
+  </footer>
+</body></html>
