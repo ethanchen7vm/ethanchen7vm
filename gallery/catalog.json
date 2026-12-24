@@ -1,0 +1,1698 @@
+[
+  {
+    "product": "Najd Tech",
+    "title": [
+      "Keep the cart through a language switch",
+      "الاحتفاظ بمحتويات السلة عند تغيير اللغة"
+    ],
+    "ask": [
+      "Add a watch in English, then check out the same three items in Arabic. A change in reading direction should leave quantities, prices and favorites alone.",
+      "أضف ساعة في الواجهة الإنجليزية ثم راجع المنتجات الثلاثة بالعربية. يفترض أن تبقى الكميات والأسعار والمفضلة كما هي عند تغيّر اتجاه القراءة."
+    ],
+    "decision": [
+      "React recreates a component when its key changes. The comparison ties that key to the locale, so switching languages restores the original two items. In the repaired store only Reset changes the key. The bag derives its subtotal from unit prices and counts, and each price has its own left-to-right text span.",
+      "يعيد React إنشاء المكوّن إذا تغيّر مفتاحه. في نسخة المقارنة تدخل اللغة ضمن المفتاح، فتعود السلة إلى المنتجين الأصليين. في النسخة المعدّلة يتغيّر المفتاح عند إعادة الضبط فقط. يُحسب المجموع من سعر كل منتج وكميته وتُعزل الأرقام عن اتجاه النص المحيط."
+    ],
+    "check": [
+      "The starting pair costs SAR 1,588. Add the SAR 1,849 watch, press Escape, switch languages and reopen the bag. Check the favorite and the SAR 3,437 subtotal. Remove the watch and the original total returns. A separate test stops the watch quantity at nine.",
+      "تبدأ السلة بمنتجين قيمتهما 1,588 ريالًا. أضف الساعة بسعر 1,849 ريالًا، ثم اضغط Escape وغيّر اللغة وافتح السلة. تحقّق من المفضلة ومن المجموع البالغ 3,437 ريالًا. حذف الساعة يعيد المجموع السابق، ويتحقق اختبار مستقل من حدّ التسع ساعات."
+    ],
+    "scope": [
+      "State lasts until a reset or a reload. The order review uses sample products and takes no payment.",
+      "تبقى البيانات حتى إعادة الضبط أو تحديث الصفحة. المنتجات تجريبية ولا تُحصّل أي مبالغ."
+    ],
+    "metric": [
+      "3 items · SAR 3,437",
+      "3 منتجات · 3,437 ريالًا"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Storefront",
+          "المتجر"
+        ],
+        "caption": [
+          "Headphones and a charger are already in the bag. Select the heart and add the Titanium Watch.",
+          "السلة تحتوي على سماعة وشاحن. اختر رمز القلب وأضف ساعة التيتانيوم."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "added",
+        "label": [
+          "Third item",
+          "المنتج الثالث"
+        ],
+        "caption": [
+          "The English drawer lists the watch above the two original items. Escape closes it and returns focus to the opener on desktop.",
+          "تظهر الساعة فوق المنتجين في السلة الإنجليزية. يغلق مفتاح Escape اللوحة ويعيد التركيز إلى زر الفتح على الحاسوب."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "before",
+        "label": [
+          "Reset reproduced",
+          "فقدان التعديل"
+        ],
+        "caption": [
+          "In the comparison, the Arabic drawer drops the watch. The total goes back to SAR 1,588.00.",
+          "في نسخة المقارنة تختفي الساعة عند فتح السلة بالعربية ويعود المجموع إلى 1,588 ريالًا."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "after",
+        "label": [
+          "Cart retained",
+          "حفظ السلة"
+        ],
+        "caption": [
+          "The drawer now opens from the other side and still shows three units and SAR 3,437.00.",
+          "تفتح اللوحة من الجهة المقابلة وتظل المنتجات الثلاثة ظاهرة مع مجموع 3,437 ريالًا."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "review",
+        "label": [
+          "Order review",
+          "مراجعة الطلب"
+        ],
+        "caption": [
+          "The review shows the same total and explicitly states that no order will be sent.",
+          "تحتفظ المراجعة بالمجموع نفسه وتوضح أن الطلب لن يُرسل."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "arabic",
+        "label": [
+          "Arabic layout",
+          "التخطيط العربي"
+        ],
+        "caption": [
+          "The Arabic grid starts on the right. Discount text stays separate from the favorite button.",
+          "تبدأ شبكة المنتجات من اليمين وتبقى نسبة الخصم منفصلة عن زر المفضلة."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile bag",
+          "سلة الجوال"
+        ],
+        "caption": [
+          "At 390 CSS pixels the drawer fills the phone and keeps the total and review control in the same view.",
+          "بعرض 390 بكسل تملأ السلة شاشة الهاتف ويظهر المجموع وزر المراجعة معًا."
+        ],
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "id": 1,
+    "slug": "rtl-shopping-cart",
+    "track": "rtl",
+    "stack": "React · Vite",
+    "accent": "#36dfc8",
+    "repo": "https://github.com/ethanchen7vm/rtl-shopping-cart",
+    "demo": "https://ethanchen7vm.github.io/rtl-shopping-cart/?lang=en",
+    "demoAr": "https://ethanchen7vm.github.io/rtl-shopping-cart/",
+    "baseline": "https://ethanchen7vm.github.io/rtl-shopping-cart/?lang=en&baseline=1",
+    "checks": 11,
+    "source": "shared.jsx",
+    "lines": "#L37",
+    "code": "<App key={baseline ? lang + rev : rev} ar={ar} t={t} />",
+    "reason": [
+      "React treats a different key as a different shop. Only Reset increments rev. Both language buttons now lead to the same mounted component, so the basket and favorites share one lifetime.",
+      "يتعامل React مع تغيّر المفتاح كمثيل متجر جديد. زر إعادة الضبط وحده يزيد قيمة rev، فيبقى مثيل المتجر نفسه عند تبديل اللغة وتحتفظ السلة والمفضلة بحالتهما."
+    ]
+  },
+  {
+    "product": "Invoice Desk",
+    "title": [
+      "Find the fifth invoice in either language",
+      "العثور على الفاتورة الخامسة باللغتين"
+    ],
+    "ask": [
+      "A new invoice can disappear when the billing screen switches languages. Search the Arabic list for the ID created in English, then inspect the decimal amount and client name together.",
+      "قد تختفي فاتورة جديدة عند تبديل لغة شاشة الفوترة. ابحث في القائمة العربية عن رقم أُنشئ بالإنجليزية، وراجع المبلغ واسم العميل معًا."
+    ],
+    "decision": [
+      "The list owns its records and search text independently of the translation function. Changing the locale updates the labels while the React component keeps its identity. A bidirectional isolation element keeps the Latin reference, decimal punctuation and phone number readable inside Arabic rows.",
+      "تحتفظ القائمة بالسجلات ونص البحث بمعزل عن الترجمة. تتغيّر التسميات عند تبديل اللغة مع بقاء مكوّن React نفسه. تعزل عناصر الاتجاه رقم الفاتورة والفاصلة العشرية ورقم الهاتف عن النص العربي."
+    ],
+    "check": [
+      "Submit a zero amount for Nova Q4 - 27 and confirm the error. Save 3274.75, switch languages, then search for INV-2026-0846. There should be exactly one row. Open it, verify the amount and switch back to check that the search text survived.",
+      "أدخل صفرًا للعميل Nova Q4 - 27 وتحقّق من رسالة الخطأ. احفظ المبلغ 3274.75 وغيّر اللغة وابحث عن INV-2026-0846. افتح النتيجة الوحيدة وراجع المبلغ ثم عُد إلى اللغة السابقة وتأكد من بقاء نص البحث."
+    ],
+    "scope": [
+      "Records live in memory. The example exercises data entry and text direction only. It produces no tax documents.",
+      "تُحفظ السجلات في الذاكرة مؤقتًا. يختبر المثال إدخال البيانات واتجاه النص ولا يصدر مستندات ضريبية."
+    ],
+    "metric": [
+      "1 matching ID · SAR 3,274.75",
+      "نتيجة واحدة · 3,274.75 ريالًا"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Four invoices",
+          "أربع فواتير"
+        ],
+        "caption": [
+          "The starting list has four records. The next entry must survive a change of language.",
+          "تضم القائمة أربعة سجلات. يجب الاحتفاظ بالسجل التالي عند تبديل اللغة."
+        ],
+        "width": 1440,
+        "height": 911
+      },
+      {
+        "id": "invalid",
+        "label": [
+          "Zero amount",
+          "مبلغ صفري"
+        ],
+        "caption": [
+          "Submitting zero leaves the drawer open and explains the amount and input requirements.",
+          "يبقى نموذج الإدخال مفتوحًا عند إرسال صفر وتظهر شروط قبول المبلغ والبيانات."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "created",
+        "label": [
+          "Fifth record",
+          "السجل الخامس"
+        ],
+        "caption": [
+          "Saving adds INV-2026-0846 for Nova Q4 - 27. The total rises to SAR 130,674.75.",
+          "تظهر الفاتورة INV-2026-0846 للعميل ويتغيّر إجمالي الفواتير إلى 130,674.75 ريالًا."
+        ],
+        "width": 1440,
+        "height": 987
+      },
+      {
+        "id": "before",
+        "label": [
+          "Empty search",
+          "بحث بلا نتائج"
+        ],
+        "caption": [
+          "The comparison recreates the original four rows. The new reference no longer matches anything.",
+          "تعيد نسخة المقارنة السجلات الأربعة الأصلية فلا يظهر الرقم الجديد في نتائج البحث."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "after",
+        "label": [
+          "Exact match",
+          "مطابقة الرقم"
+        ],
+        "caption": [
+          "The repaired list shows one result out of five using the same reference in Arabic.",
+          "تظهر نتيجة واحدة من بين خمس فواتير عند استخدام الرقم نفسه في القائمة العربية."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "detail",
+        "label": [
+          "Read the amount",
+          "قراءة المبلغ"
+        ],
+        "caption": [
+          "The details put the Latin ID, mixed client name and two decimal places together without reversing the digits.",
+          "تجمع التفاصيل رقم الفاتورة واسم العميل والمبلغ بمنزلتين عشريتين مع الحفاظ على ترتيب الأرقام."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile detail",
+          "التفاصيل على الجوال"
+        ],
+        "caption": [
+          "The same reference can be checked from the narrow detail panel.",
+          "يمكن مراجعة الرقم ذاته في لوحة التفاصيل الضيقة على الجوال."
+        ],
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "id": 2,
+    "slug": "rtl-invoice-desk",
+    "track": "rtl",
+    "stack": "React · Vite",
+    "accent": "#89c2ff",
+    "repo": "https://github.com/ethanchen7vm/rtl-invoice-desk",
+    "demo": "https://ethanchen7vm.github.io/rtl-invoice-desk/?lang=en",
+    "demoAr": "https://ethanchen7vm.github.io/rtl-invoice-desk/",
+    "baseline": "https://ethanchen7vm.github.io/rtl-invoice-desk/?lang=en&baseline=1",
+    "checks": 9,
+    "source": "main.jsx",
+    "lines": "#L25-L27",
+    "code": "const filtered = rows.filter((r) =>\n  [r.en, r.ar, r.id].some((x) => x.toLowerCase().includes(query.trim().toLowerCase())),\n)",
+    "reason": [
+      "Search the invoice record before formatting its visible label. Both customer spellings and the ID remain available when the direction changes. The invoice number, phone and amount have their own text direction.",
+      "يجري البحث في سجل الفاتورة قبل تنسيق النص المعروض. يظل الاسم باللغتين ورقم الفاتورة متاحًا بعد تغيير الاتجاه، وتُعزل أرقام الفاتورة والهاتف والمبلغ عن النص المحيط."
+    ]
+  },
+  {
+    "product": "Luma",
+    "title": [
+      "Carry a quote draft between real URLs",
+      "نقل مسودة طلب السعر بين رابطين"
+    ],
+    "ask": [
+      "An Arabic product link needs to work on first load. The buyer also needs to keep the quantity and sample email while switching languages midway through an inquiry.",
+      "ينبغي أن يعمل رابط المنتج العربي من أول زيارة. ويحتاج المشتري إلى الاحتفاظ بالكمية والبريد التجريبي عند تغيير اللغة أثناء طلب السعر."
+    ],
+    "decision": [
+      "Next.js exports a home page, a product and an inquiry for each locale. Each route sets the reading direction in its HTML. The inquiry stores two draft fields in session storage, restores them after mounting and waits for that step before enabling submission.",
+      "يصدّر Next.js صفحة رئيسية وصفحة منتج ونموذج طلب لكل لغة. يحدّد كل مسار اتجاه القراءة في HTML. يحفظ النموذج حقلين في ذاكرة الجلسة ويستعيدهما بعد التحميل ثم يتيح المعاينة."
+    ],
+    "check": [
+      "Refresh the English and Arabic pages for LN-240. Reject zero units, change the quantity to 12 and follow the Arabic link in the same tab. Reload the draft, then clear it and reload once more to confirm both keys are gone.",
+      "حدّث صفحتي المنتج LN-240 باللغتين. جرّب كمية صفرية ثم غيّرها إلى 12 وانتقل إلى العربية في علامة التبويب نفسها. حدّث الصفحة ثم امسح المسودة وأعد التحميل للتحقق من حذف الحقلين."
+    ],
+    "scope": [
+      "Use a sample address. The draft is scoped to the tab and browser origin. The preview does not send an inquiry.",
+      "استخدم عنوانًا تجريبيًا. تبقى المسودة ضمن الموقع وعلامة التبويب الحالية ولا تُرسل المعاينة طلبًا."
+    ],
+    "metric": [
+      "2 languages · 6 routes",
+      "لغتان · 6 مسارات"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "English entry",
+          "البداية بالإنجليزية"
+        ],
+        "caption": [
+          "The lighting catalog starts a buyer on the route to the LN-240 fixture.",
+          "يوصل دليل الإضاءة المشتري إلى صفحة وحدة الإنارة LN-240."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "product",
+        "label": [
+          "Arabic deep link",
+          "رابط المنتج العربي"
+        ],
+        "caption": [
+          "The Arabic product loads directly after refresh. Its code and 24 W specification are unchanged.",
+          "تظهر صفحة المنتج العربية مباشرة بعد التحديث ويبقى الرمز والاستطاعة 24 واط كما كانا."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "invalid",
+        "label": [
+          "Rejected quantity",
+          "كمية غير مقبولة"
+        ],
+        "caption": [
+          "Zero units trigger a form-level message before any preview appears.",
+          "تظهر رسالة في النموذج قبل إتاحة المعاينة عند إدخال صفر."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "draft",
+        "label": [
+          "English draft",
+          "المسودة الإنجليزية"
+        ],
+        "caption": [
+          "The corrected draft contains 12 units and a synthetic email address before navigation.",
+          "تحتوي المسودة بعد التصحيح على 12 وحدة وبريد تجريبي قبل الانتقال."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "before",
+        "label": [
+          "Lost fields",
+          "فقدان الحقول"
+        ],
+        "caption": [
+          "The comparison leaves both fields empty after navigation. Submitting exposes the missing draft.",
+          "تفرغ الحقول في نسخة المقارنة بعد تبديل اللغة وتكشف المعاينة فقدان المسودة."
+        ],
+        "width": 1440,
+        "height": 1001
+      },
+      {
+        "id": "after",
+        "label": [
+          "Arabic preview",
+          "المعاينة العربية"
+        ],
+        "caption": [
+          "The Arabic form restores both fields and previews LN-240 × 12.",
+          "يستعيد النموذج العربي الحقلين ويعرض 12 وحدة من المنتج LN-240."
+        ],
+        "width": 1440,
+        "height": 1028
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile inquiry",
+          "الطلب على الجوال"
+        ],
+        "caption": [
+          "The illustration and quote form stack in one reading column on a phone.",
+          "يظهر الرسم والنموذج في عمود واحد على الهاتف."
+        ],
+        "width": 390,
+        "height": 914
+      }
+    ],
+    "id": 3,
+    "slug": "nextjs-arabic-rfq",
+    "track": "rtl",
+    "stack": "Next.js · React · static export",
+    "accent": "#ffbe67",
+    "repo": "https://github.com/ethanchen7vm/nextjs-arabic-rfq",
+    "demo": "https://ethanchen7vm.github.io/nextjs-arabic-rfq/en/products/ln-240/",
+    "demoAr": "https://ethanchen7vm.github.io/nextjs-arabic-rfq/ar/products/ln-240/",
+    "baseline": "https://ethanchen7vm.github.io/nextjs-arabic-rfq/en/inquiry/?baseline=1",
+    "checks": 11,
+    "source": "app/studio.jsx",
+    "lines": "#L22-L28",
+    "code": "let before = new URLSearchParams(location.search).get('baseline') === '1'\nB(before)\nif (form && !before) {\n  Q(sessionStorage.getItem('luma.units') || '')\n  M(sessionStorage.getItem('luma.demoEmail') || '')\n}\nA(true)",
+    "reason": [
+      "An ordinary link loads a fresh page. Writing each edit to session storage lets the next route read it after mounting. The inquiry waits for this step to finish before accepting input.",
+      "يفتح الرابط العادي صفحة جديدة. تُحفظ كل قيمة في تخزين الجلسة ليقرأها المسار التالي عند التحميل. ينتظر نموذج الطلب اكتمال الاستعادة قبل السماح بالإدخال."
+    ]
+  },
+  {
+    "product": "Nocturne",
+    "title": [
+      "Keep stage left on the same side",
+      "تثبيت مواضع المقاعد عند تعريب الواجهة"
+    ],
+    "ask": [
+      "An Arabic booking summary should move. The physical seats should stay put. Select a group of four and watch row B as the reading direction changes.",
+      "يتغيّر موضع ملخص الحجز عند التعريب، ويجب أن تبقى المقاعد في مواضعها. اختر مجموعة من أربعة مقاعد وراقب الصف B عند تغيير اتجاه القراءة."
+    ],
+    "decision": [
+      "The hall keeps a physical coordinate system. Each seat has a stable row and two-digit number. The group finder rejects occupied seats and blocks that cross either aisle. It then scores valid groups by distance from the center and the preferred row.",
+      "تحتفظ القاعة بإحداثيات ثابتة ويُعرّف كل مقعد بحرف الصف ورقم من خانتين. يستبعد البحث المقاعد المشغولة والمجموعات التي يتخللها ممر، ثم يرتّب الخيارات حسب قربها من الوسط والصف المفضّل."
+    ],
+    "check": [
+      "Choose four seats and switch languages. The test compares the center of B08 relative to the hall width and checks all four IDs. It also rejects a fifth seat and checks the SAR 1,920 ticket. Try smaller groups to see how the aisles affect selection.",
+      "اختر أربعة مقاعد وبدّل اللغة. يقيس الاختبار موضع مركز B08 نسبةً إلى عرض القاعة ويتحقق من أرقام المقاعد الأربعة ومن رفض مقعد خامس ومن تذكرة بقيمة 1,920 ريالًا. جرّب مجموعات أصغر لملاحظة أثر الممرات."
+    ],
+    "scope": [
+      "Availability is synthetic. A ticket is a local preview. The exercise makes no reservation.",
+      "التوافر تجريبي والتذكرة معاينة محلية فقط، ولا يُحجز أي مقعد فعلي."
+    ],
+    "metric": [
+      "B08–B11 · SAR 1,920",
+      "B08–B11 · 1,920 ريالًا"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "The room",
+          "القاعة"
+        ],
+        "caption": [
+          "The plan has eight rows of 18 seats, two aisles and a stage at the top.",
+          "تضم الخريطة ثمانية صفوف في كل منها 18 مقعدًا وممرين ومسرحًا في الأعلى."
+        ],
+        "width": 1440,
+        "height": 975
+      },
+      {
+        "id": "group",
+        "label": [
+          "Find four",
+          "اختيار أربعة مقاعد"
+        ],
+        "caption": [
+          "The English group finder chooses B08, B09, B10 and B11 in one continuous block.",
+          "يختار البحث بالإنجليزية المقاعد المتجاورة من B08 حتى B11."
+        ],
+        "width": 1440,
+        "height": 975
+      },
+      {
+        "id": "before",
+        "label": [
+          "Mirrored map",
+          "خريطة معكوسة"
+        ],
+        "caption": [
+          "In the comparison the hall mirrors. The compact group looks plausible even though the first seat changed sides.",
+          "تنقلب القاعة في نسخة المقارنة. تبدو المجموعة سليمة رغم انتقال أول مقعد إلى الجانب الآخر."
+        ],
+        "width": 1440,
+        "height": 1015
+      },
+      {
+        "id": "after",
+        "label": [
+          "Locked geometry",
+          "هندسة ثابتة"
+        ],
+        "caption": [
+          "The summary changes sides while the seats keep their orientation and the group total stays at SAR 1,920.",
+          "ينتقل الملخص إلى الجهة المقابلة مع ثبات مواضع المقاعد والمجموع عند 1,920 ريالًا."
+        ],
+        "width": 1440,
+        "height": 975
+      },
+      {
+        "id": "limit",
+        "label": [
+          "Selection limit",
+          "حدّ الاختيار"
+        ],
+        "caption": [
+          "Selecting another available seat produces a warning and keeps the original four.",
+          "تظهر رسالة عند اختيار مقعد إضافي مع بقاء المقاعد الأربعة."
+        ],
+        "width": 1440,
+        "height": 975
+      },
+      {
+        "id": "ticket",
+        "label": [
+          "Ticket check",
+          "مراجعة التذكرة"
+        ],
+        "caption": [
+          "The preview carries the same four seat identifiers and total.",
+          "تحمل المعاينة أرقام المقاعد الأربعة والمبلغ ذاته."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile plan",
+          "خريطة الجوال"
+        ],
+        "caption": [
+          "The controls stack below the plan at phone width. Zoom stays inside the venue area.",
+          "تظهر الأدوات أسفل الخريطة على الجوال ويظل التكبير ضمن مساحة القاعة."
+        ],
+        "width": 390,
+        "height": 1093
+      }
+    ],
+    "id": 4,
+    "slug": "rtl-theatre-seating",
+    "track": "rtl",
+    "stack": "JavaScript · SVG",
+    "accent": "#cfabff",
+    "repo": "https://github.com/ethanchen7vm/rtl-theatre-seating",
+    "demo": "https://ethanchen7vm.github.io/rtl-theatre-seating/?lang=en",
+    "demoAr": "https://ethanchen7vm.github.io/rtl-theatre-seating/",
+    "baseline": "https://ethanchen7vm.github.io/rtl-theatre-seating/?lang=en&baseline=1",
+    "checks": 9,
+    "source": "web/booking.js",
+    "lines": "#L90-L95",
+    "code": "${seq(8, (i) =>\n  seq(18, (j) => {\n    const c = code(i, j),\n      a = j - 8.5,\n      x = 420 + 39 * a + (j < 5 ? -30 : j > 12 ? 30 : 0),\n      y = 99 + i * 44 + 53 * (1 - (a / 8.5) ** 2)",
+    "reason": [
+      "Each seat ID maps to a point in an 840 × 490 coordinate system. Two offsets reserve the aisles. Wrapping the physical map in a left-to-right container keeps those coordinates stable while labels and checkout follow the page language.",
+      "يرتبط كل مقعد بإحداثيات ضمن مساحة 840 × 490. تترك إزاحتان مكانًا للممرين. يحافظ الاتجاه الثابت للخريطة على موقع المقعد بينما تتبع التسميات وملخص الحجز لغة الصفحة."
+    ]
+  },
+  {
+    "product": "PulseBoard",
+    "title": [
+      "Recover a save after the connection drops",
+      "استعادة مسودة بعد انقطاع الاتصال"
+    ],
+    "ask": [
+      "The search box says “support” while an old invoice request is still in flight. At the same time an edit needs to survive an outage. Check both the result list and what the next window reads.",
+      "تظهر كلمة «support» في البحث فيما لا يزال طلب «invoice» قيد التنفيذ. وفي الوقت نفسه يحتاج المستخدم إلى الاحتفاظ بتعديل عند انقطاع الاتصال. راقب القائمة ثم راجع القيمة في نافذة أخرى."
+    ],
+    "decision": [
+      "Each query carries a sequence number. A slower reply can update the list only while it is still current. The save handler keeps the editable field separate from the last committed name. A failed request leaves the draft alone and a successful request updates the value that Cancel restores.",
+      "لكل طلب بحث رقم تسلسلي. لا تُحدّث الاستجابة المتأخرة القائمة إلا إذا كانت تخص آخر طلب. يفصل معالج الحفظ المسودة عن آخر اسم محفوظ. عند الفشل يبقى التعديل، وعند النجاح تتحدّث القيمة التي يستعيدها زر الإلغاء."
+    ],
+    "check": [
+      "Quickly replace “invoice” with “support”. The first query waits 300 ms. Rename the workspace to Atlas planning, simulate an outage, save and retry. Open another window after saving. In the local test the service also closes and reopens the database.",
+      "استبدل «invoice» سريعًا بكلمة «support». يتأخر الطلب الأول 300 مللي ثانية. غيّر الاسم إلى Atlas planning وحاكِ انقطاع الاتصال ثم احفظ وأعد المحاولة. افتح نافذة أخرى بعد الحفظ. يتحقق الاختبار المحلي أيضًا من الاسم بعد إغلاق قاعدة البيانات وإعادة فتحها."
+    ],
+    "scope": [
+      "The public simulation saves the name in this browser. The loopback service writes one SQLite row. Unsaved text is lost on reload and concurrent edits are outside the exercise.",
+      "تحفظ المحاكاة العامة الاسم في المتصفح، بينما تكتب الخدمة المحلية سجلًا في SQLite. تفقد المسودة غير المحفوظة عند تحديث الصفحة ولا يغطي المثال التحرير المتزامن."
+    ],
+    "metric": [
+      "2 windows · 1 saved name",
+      "نافذتان · اسم محفوظ واحد"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Workspace",
+          "مساحة العمل"
+        ],
+        "caption": [
+          "Three synthetic projects share a single workspace name. Use a sample value for the rename.",
+          "تتشارك ثلاثة مشاريع تجريبية اسم مساحة عمل واحدة. استخدم اسمًا تجريبيًا للتعديل."
+        ],
+        "width": 1440,
+        "height": 906
+      },
+      {
+        "id": "search",
+        "label": [
+          "Latest request",
+          "أحدث طلب"
+        ],
+        "caption": [
+          "The reply for “invoice” arrives late. The only visible match remains Support Ticket Triage.",
+          "تصل استجابة «invoice» متأخرة وتبقى نتيجة Support Ticket Triage وحدها."
+        ],
+        "width": 1440,
+        "height": 904
+      },
+      {
+        "id": "before",
+        "label": [
+          "Interrupted save",
+          "انقطاع الحفظ"
+        ],
+        "caption": [
+          "The outage removes unavailable results. The edit stays in the field beside a message that the draft was retained.",
+          "تختفي النتائج غير المتاحة عند الانقطاع ويبقى التعديل مع رسالة تؤكد حفظ المسودة مؤقتًا."
+        ],
+        "width": 1440,
+        "height": 904
+      },
+      {
+        "id": "reconnected",
+        "label": [
+          "Reconnect",
+          "استعادة الاتصال"
+        ],
+        "caption": [
+          "The project list returns after retry. The draft still needs an explicit save.",
+          "تعود قائمة المشاريع بعد إعادة الاتصال وتظل المسودة بانتظار الحفظ."
+        ],
+        "width": 1440,
+        "height": 904
+      },
+      {
+        "id": "after",
+        "label": [
+          "Committed value",
+          "الاسم المحفوظ"
+        ],
+        "caption": [
+          "Saving confirms Atlas planning. A second window reads the same value in this browser.",
+          "يؤكد الحفظ اسم Atlas planning وتقرأ نافذة أخرى القيمة نفسها في المتصفح."
+        ],
+        "width": 1440,
+        "height": 904
+      },
+      {
+        "id": "failure",
+        "label": [
+          "A second edit",
+          "تعديل ثانٍ"
+        ],
+        "caption": [
+          "An isolated save failure leaves “Unsaved draft” editable. Cancel restores Atlas planning.",
+          "يبقى التعديل الثاني قابلًا للتحرير عند فشل الحفظ ويعيد الإلغاء الاسم السابق."
+        ],
+        "width": 1440,
+        "height": 904
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile workspace",
+          "مساحة العمل على الجوال"
+        ],
+        "caption": [
+          "The search and workspace controls stack without changing the saved name.",
+          "تظهر أدوات البحث وتعديل المساحة في عمود واحد مع الاحتفاظ بالاسم."
+        ],
+        "width": 390,
+        "height": 1258
+      }
+    ],
+    "id": 5,
+    "slug": "resilient-workspace",
+    "track": "repair",
+    "stack": "Node.js · SQLite",
+    "accent": "#4fefde",
+    "repo": "https://github.com/ethanchen7vm/resilient-workspace",
+    "demo": "https://ethanchen7vm.github.io/resilient-workspace/",
+    "demoAr": "https://ethanchen7vm.github.io/resilient-workspace/",
+    "baseline": "",
+    "checks": 10,
+    "source": "service.mjs",
+    "lines": "#L17-L26",
+    "code": "function run({ action = '', name, q = '' }) {\n  if (action === 'save') {\n    if (typeof name !== 'string' || !name.trim() || name.trim().length > 55)\n      fail('Use 1 to 55 characters')\n    write('UPDATE workspace SET name=? WHERE id=1', name.trim())\n  } else if (action !== '') fail('Unknown action')\n  return {\n    name: get('SELECT name FROM workspace WHERE id=1').name,\n    projects: projects.filter((x) => x.toLowerCase().includes(String(q).toLowerCase())),\n  }",
+    "reason": [
+      "The service returns a fresh database read after a valid write. The client keeps the unsaved name separate. A second browser window is useful here because a local success message could simply echo the draft.",
+      "تعيد الخدمة قراءة قاعدة البيانات بعد الحفظ الناجح. يحتفظ المتصفح بالمسودة منفصلة. تفيد نافذة ثانية في التحقق من القيمة لأن رسالة النجاح قد تكرر ما كتبه المستخدم فقط."
+    ]
+  },
+  {
+    "product": "Studio Vault",
+    "title": [
+      "Recheck access on the next file request",
+      "فحص صلاحية الوصول مع كل طلب ملف"
+    ],
+    "ask": [
+      "What happens if someone keeps a reference to a file after losing reviewer access? Compare two sample organizations, then remove the North reviewer and watch what the next request returns.",
+      "ماذا يحدث إذا احتفظ المراجع بمرجع ملف بعد سحب الصلاحية؟ قارن بين مؤسستين تجريبيتين ثم أزل صلاحية مراجع North وراقب نتيجة الطلب التالي."
+    ],
+    "decision": [
+      "The local handler resolves the sample role and organization on every request. It checks current membership, then reads a file by both organization and identifier. An administrator can add a version. A reviewer can read only the collection they currently belong to.",
+      "تحدد الخدمة المحلية الدور والمؤسسة في كل طلب. تفحص العضوية الحالية ثم تقرأ الملف باستخدام معرّفه والمؤسسة معًا. يستطيع المسؤول إضافة إصدار، ويقتصر وصول المراجع على مجموعة مؤسسته ما دامت العضوية سارية."
+    ],
+    "check": [
+      "Read a North file as a reviewer. Switch to North Admin to revoke that reviewer and return to the reviewer view. The list is empty. The separate server test repeats the earlier file read by ID and expects denial. Restoring membership permits another read.",
+      "اقرأ ملفًا بصلاحية المراجع ثم انتقل إلى مسؤول North واسحب الصلاحية. ارجع إلى حساب المراجع لترى قائمة فارغة. يعيد اختبار الخادم طلب الملف بالمعرّف السابق ويتحقق من رفضه. تعيد العضوية المستعادة حق القراءة."
+    ],
+    "scope": [
+      "The identities are selectable fixtures. Browser state illustrates the flow. The local service tests SQLite authorization decisions without implementing sign-in. Revocation cannot remove files that someone already downloaded.",
+      "الهويات تجريبية ويمكن تبديلها. تشرح المحاكاة الخطوات وتختبر الخدمة المحلية قرارات الوصول في SQLite دون نظام تسجيل دخول. لا يؤدي سحب الصلاحية إلى حذف نسخ سبق تنزيلها."
+    ],
+    "metric": [
+      "6 files → 0 after revocation",
+      "من 6 ملفات إلى صفر بعد سحب الصلاحية"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "North admin",
+          "مسؤول North"
+        ],
+        "caption": [
+          "North starts with six sample files and an administrator who can remove reviewer access.",
+          "تبدأ مؤسسة North بستة ملفات تجريبية ومسؤول يملك صلاحية إزالة المراجع."
+        ],
+        "width": 1440,
+        "height": 1114
+      },
+      {
+        "id": "reviewer",
+        "label": [
+          "Read only",
+          "قراءة فقط"
+        ],
+        "caption": [
+          "The reviewer can download from North. Upload controls are unavailable for this role.",
+          "يمكن للمراجع تنزيل ملفات North ولا تتاح له أدوات الرفع."
+        ],
+        "width": 1440,
+        "height": 1114
+      },
+      {
+        "id": "before",
+        "label": [
+          "Revoked",
+          "سحب الصلاحية"
+        ],
+        "caption": [
+          "The reviewer now sees an access message and no file entries.",
+          "تظهر للمراجع رسالة منع الوصول وتختفي جميع الملفات."
+        ],
+        "width": 1440,
+        "height": 980
+      },
+      {
+        "id": "after",
+        "label": [
+          "Restored",
+          "استعادة الصلاحية"
+        ],
+        "caption": [
+          "Granting membership again restores the North collection without granting upload privileges.",
+          "تُظهر إعادة العضوية ملفات North دون منح المراجع حق الرفع."
+        ],
+        "width": 1440,
+        "height": 1114
+      },
+      {
+        "id": "arabic",
+        "label": [
+          "South in Arabic",
+          "واجهة South بالعربية"
+        ],
+        "caption": [
+          "The Arabic interface lists South’s six records. A newly added North file stays out of this list.",
+          "تظهر في الواجهة العربية سجلات South الستة ويظل الملف الجديد الخاص بمؤسسة North خارجها."
+        ],
+        "width": 1440,
+        "height": 1114
+      },
+      {
+        "id": "guest",
+        "label": [
+          "Guest view",
+          "الضيف"
+        ],
+        "caption": [
+          "The guest has no organization or file list. The local test checks the same condition.",
+          "لا يرتبط الضيف بمؤسسة ولا تظهر له ملفات. يتحقق الاختبار المحلي من الحالة نفسها."
+        ],
+        "width": 1440,
+        "height": 980
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile RTL",
+          "التخطيط العربي على الجوال"
+        ],
+        "caption": [
+          "The South administrator view stacks the Arabic file list, role selector and upload control.",
+          "تُرتّب قائمة الملفات واختيار الدور وأداة الرفع على شاشة جوال مسؤول South."
+        ],
+        "width": 390,
+        "height": 1801
+      }
+    ],
+    "id": 6,
+    "slug": "tenant-file-access",
+    "track": "repair",
+    "stack": "Node.js · SQLite",
+    "accent": "#c6b4ff",
+    "repo": "https://github.com/ethanchen7vm/tenant-file-access",
+    "demo": "https://ethanchen7vm.github.io/tenant-file-access/",
+    "demoAr": "https://ethanchen7vm.github.io/tenant-file-access/",
+    "baseline": "",
+    "checks": 12,
+    "source": "service.mjs",
+    "lines": "#L54-L61",
+    "code": "// Re-read membership on every list and download, including existing links.\nconst revoked = get('SELECT revoked FROM reviewers WHERE id=1').revoked\nconst allowed = !!org && !(user === 'review' && revoked)\nif (action === 'file') {\n  const row = allowed && get('SELECT title,body FROM files WHERE org=? AND id=?', org, id)\n  if (!row) fail('Access denied', 403)\n  return { title: row.title, data: Buffer.from(row.body).toString('base64') }\n}",
+    "reason": [
+      "The folder and the single-file route share a membership check. A remembered file ID still has to match both the current organization and the reviewer’s current access. The role picker supplies sample identities.",
+      "يتحقق مسارا المجلد والملف من العضوية في كل طلب. يجب أن ينتمي الملف إلى المؤسسة الحالية وأن تظل صلاحية المراجع سارية حتى مع معرفة رقم الملف. الأدوار هنا للتجربة."
+    ]
+  },
+  {
+    "product": "Export Desk",
+    "title": [
+      "Give each paid order one credit grant",
+      "إضافة الرصيد مرة واحدة لكل طلب مدفوع"
+    ],
+    "ask": [
+      "The same $12 purchase can produce repeated notifications. A buyer must receive 100 export credits once, even if a write fails or another event ID arrives after a credit has been spent.",
+      "قد يصل أكثر من إشعار لعملية شراء واحدة بقيمة 12 دولارًا. يستحق المشتري 100 نقطة تصدير مرة واحدة حتى إذا فشلت الكتابة أو ورد معرّف حدث آخر بعد استخدام نقطة."
+    ],
+    "decision": [
+      "The local Stripe SDK signs and verifies a sample checkout event. A transaction records the event, paid flag and positive ledger entry together. The event table uses the event ID. The grant uses the order ID. A later export adds its own negative entry and never rewrites the grant.",
+      "توقّع مكتبة Stripe المحلية حدث دفع تجريبيًا وتتحقق منه. تجمع معاملة واحدة تسجيل الحدث وحالة الدفع وإضافة الرصيد. يُستخدم معرّف الحدث للتسجيل ومعرّف الطلب لإضافة الرصيد. ويسجَّل التصدير في قيد سالب مستقل."
+    ],
+    "check": [
+      "Create a fresh order and simulate a write failure. The balance stays at zero. Deliver the payment, replay it, then send a new event ID for the same order. Two distinct event IDs produce one grant. Export once and replay. The balance stays at 99.",
+      "أنشئ طلبًا وحاكِ فشل الكتابة. يبقى الرصيد صفرًا. حاكِ الدفع وكرّر الحدث ثم أرسل معرّفًا جديدًا للطلب نفسه. يظهر حدثان مع إضافة واحدة. صدّر مرة ثم كرّر الإشعار ليبقى الرصيد 99."
+    ],
+    "scope": [
+      "The browser illustrates state changes. The local process uses a temporary signing secret and SQLite. No live Stripe endpoint, card details or money movement is involved.",
+      "تعرض المحاكاة انتقالات الحالة. تستخدم الخدمة المحلية مفتاح توقيع مؤقتًا وSQLite. لا يوجد اتصال ببوابة دفع حقيقية ولا تُستخدم بيانات بطاقات أو أموال."
+    ],
+    "metric": [
+      "2 event IDs · 1 credit grant",
+      "معرّفا حدث · إضافة واحدة للرصيد"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Fresh account",
+          "حساب جديد"
+        ],
+        "caption": [
+          "The first account has no events, no purchased credits and no available export.",
+          "لا يملك الحساب الأول أحداثًا أو رصيدًا ولا تتاح له عملية التصدير."
+        ],
+        "width": 1440,
+        "height": 966
+      },
+      {
+        "id": "order",
+        "label": [
+          "Create order",
+          "إنشاء الطلب"
+        ],
+        "caption": [
+          "An unpaid sample order enables the payment and write-failure actions.",
+          "يتيح الطلب التجريبي غير المدفوع محاكاة الدفع وفشل الكتابة."
+        ],
+        "width": 1440,
+        "height": 966
+      },
+      {
+        "id": "before",
+        "label": [
+          "Rollback",
+          "التراجع عن الكتابة"
+        ],
+        "caption": [
+          "The failed attempt leaves the UI at zero. The local test also checks the paid flag and event count.",
+          "تبقى الواجهة عند صفر بعد الفشل. يتحقق الاختبار المحلي من حالة الدفع وعدد الأحداث كذلك."
+        ],
+        "width": 1440,
+        "height": 966
+      },
+      {
+        "id": "grant",
+        "label": [
+          "First grant",
+          "أول إضافة"
+        ],
+        "caption": [
+          "A successful retry adds one positive entry worth 100 credits.",
+          "تضيف المحاولة الناجحة قيدًا موجبًا واحدًا بقيمة 100 نقطة."
+        ],
+        "width": 1440,
+        "height": 1005
+      },
+      {
+        "id": "after",
+        "label": [
+          "Duplicate event",
+          "إشعار آخر"
+        ],
+        "caption": [
+          "Two distinct event IDs appear on the left. The right side still shows a single 100-credit entry.",
+          "يظهر معرّفان مختلفان للأحداث، بينما يظل قيد الإضافة الوحيد بقيمة 100 نقطة."
+        ],
+        "width": 1440,
+        "height": 1061
+      },
+      {
+        "id": "spent",
+        "label": [
+          "Spend and replay",
+          "الاستخدام وإعادة الإرسال"
+        ],
+        "caption": [
+          "An export deducts one. Another replay keeps the balance at 99 and preserves both entries.",
+          "يخصم التصدير نقطة واحدة. يبقى الرصيد 99 بعد تكرار الإشعار ويظل القيدان محفوظين."
+        ],
+        "width": 1440,
+        "height": 1061
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile ledger",
+          "دفتر الرصيد على الجوال"
+        ],
+        "caption": [
+          "The mobile view keeps the event list and the debit available in one vertical flow.",
+          "يتيح التخطيط على الجوال مراجعة الأحداث وقيد الخصم بالتمرير الرأسي."
+        ],
+        "width": 390,
+        "height": 1637
+      }
+    ],
+    "id": 7,
+    "slug": "stripe-fulfillment-ledger",
+    "track": "repair",
+    "stack": "Node.js · SQLite · Stripe SDK",
+    "accent": "#ff965f",
+    "repo": "https://github.com/ethanchen7vm/stripe-fulfillment-ledger",
+    "demo": "https://ethanchen7vm.github.io/stripe-fulfillment-ledger/",
+    "demoAr": "https://ethanchen7vm.github.io/stripe-fulfillment-ledger/",
+    "baseline": "",
+    "checks": 12,
+    "source": "service.mjs",
+    "lines": "#L50-L54",
+    "code": "// A retry may receive a new event ID. The credit entry is keyed by order.\nwrite('INSERT OR IGNORE INTO events VALUES (?,?)', event.id, item.id)\nwrite('UPDATE orders SET paid=1 WHERE id=?', item.id)\nwrite('INSERT OR IGNORE INTO entries VALUES (?,?,100)', item.id, who)\nif (action === 'fault') fail('Simulated write failure · transaction rolled back')",
+    "reason": [
+      "The event row answers “Have I seen this delivery?” The ledger row answers “Has this order funded the account?” A transaction writes them together. Retaining both keys lets the log show two different deliveries for a single credit.",
+      "يسجل جدول الأحداث ما إذا كان الإشعار قد وصل من قبل، بينما يسجل دفتر الرصيد ما إذا كان الطلب قد أضاف رصيدًا. تُكتب القيمتان في معاملة واحدة ليُحفظ إشعاران مختلفان مع إضافة واحدة."
+    ]
+  },
+  {
+    "product": "Release Room",
+    "title": [
+      "Catch a bad copy before switching traffic",
+      "كشف اختلاف الملفات قبل تحويل القراءة"
+    ],
+    "ask": [
+      "Both sides of a migration show twelve files. One of those files contains different bytes. Compare it with a missing file, then rehearse switching reads to a verified copy and back again.",
+      "يعرض طرفا الترحيل اثني عشر ملفًا، لكن محتوى أحد الملفات مختلف. قارن هذه الحالة بملف مفقود ثم جرّب تحويل القراءة إلى النسخة المطابقة والعودة إلى المصدر."
+    ],
+    "decision": [
+      "The service builds a manifest of IDs, organizations, names and SHA-256 digests. Any difference blocks the switch. It checks again inside the transaction that changes the read path. While the target is active the copy commands are disabled in the UI and refused by the service.",
+      "تُنشئ الخدمة سجلًا يضم المعرّفات والمؤسسات والأسماء وبصمات SHA-256. يمنع أي اختلاف التحويل ويُعاد الفحص داخل معاملة تغيير مسار القراءة. عند تفعيل الوجهة تتعطل أوامر النسخ في الواجهة وترفضها الخدمة أيضًا."
+    ],
+    "check": [
+      "Copy all but one file to expose Draft-12.txt. Then change one file. Draft-4.txt is flagged even at 12 / 12. Sync all, switch the portal, download Draft-4.txt and roll back. The local test compares the actual payload before, during and after the switch.",
+      "انسخ الملفات باستثناء واحد لاكتشاف غياب Draft-12.txt. غيّر محتوى ملف واحد ليظهر اختلاف Draft-4.txt رغم اكتمال العدد. زامن الملفات وحوّل القراءة ونزّل الملف ثم عُد إلى المصدر. يقارن الاختبار المحلي البيانات قبل التحويل وأثناءه وبعده."
+    ],
+    "scope": [
+      "The online rehearsal uses sample objects. Two SQLite tables stand in for source and target locally. It does not provision cloud resources, redirect DNS or reconcile concurrent writes.",
+      "تستخدم المحاكاة كائنات تجريبية ويمثّل جدولان محليان في SQLite المصدر والوجهة. لا يجري إنشاء موارد سحابية أو تعديل DNS أو دمج كتابات متزامنة."
+    ],
+    "metric": [
+      "12 of 12 · 1 mismatch",
+      "12 من 12 · اختلاف واحد"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Source active",
+          "المصدر نشط"
+        ],
+        "caption": [
+          "The target starts empty. Reads come from the original collection.",
+          "تبدأ الوجهة فارغة وتأتي القراءات من المجموعة الأصلية."
+        ],
+        "width": 1440,
+        "height": 1051
+      },
+      {
+        "id": "partial",
+        "label": [
+          "One missing",
+          "ملف مفقود"
+        ],
+        "caption": [
+          "Only eleven documents were copied. Draft-12.txt is named and the switch is unavailable.",
+          "نُسخ أحد عشر ملفًا فقط. يظهر اسم Draft-12.txt ولا يتاح التحويل."
+        ],
+        "width": 1440,
+        "height": 1054
+      },
+      {
+        "id": "before",
+        "label": [
+          "Same count",
+          "العدد نفسه"
+        ],
+        "caption": [
+          "Both counts are twelve. A changed Draft-4.txt still blocks the release.",
+          "العدد اثنا عشر في الجانبين، لكن اختلاف محتوى Draft-4.txt ما زال يمنع التحويل."
+        ],
+        "width": 1440,
+        "height": 1111
+      },
+      {
+        "id": "ready",
+        "label": [
+          "Verified copy",
+          "نسخة متطابقة"
+        ],
+        "caption": [
+          "A fresh sync clears the difference. The source remains active until the operator switches reads.",
+          "تزيل المزامنة الاختلاف ويظل المصدر نشطًا حتى تنفيذ أمر التحويل."
+        ],
+        "width": 1440,
+        "height": 1145
+      },
+      {
+        "id": "after",
+        "label": [
+          "Target active",
+          "الوجهة نشطة"
+        ],
+        "caption": [
+          "The portal serves the verified target. Copy operations are locked and the sample download remains available.",
+          "تعرض البوابة النسخة المطابقة. تُقفل عمليات النسخ ويبقى تنزيل الملف التجريبي متاحًا."
+        ],
+        "width": 1440,
+        "height": 1202
+      },
+      {
+        "id": "restored",
+        "label": [
+          "Rollback",
+          "العودة إلى المصدر"
+        ],
+        "caption": [
+          "The source and v1 marker are restored. The last five actions provide a short history of the rehearsal.",
+          "تعود القراءة إلى المصدر وعلامة الإصدار إلى v1 وتُظهر آخر خمس خطوات سجل التجربة."
+        ],
+        "width": 1440,
+        "height": 1258
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile inspection",
+          "الفحص على الجوال"
+        ],
+        "caption": [
+          "The narrow layout keeps the active host, the file count and the rollback action in reading order.",
+          "يعرض التخطيط الضيق المصدر النشط وعدد الملفات وأمر العودة بترتيب واضح."
+        ],
+        "width": 390,
+        "height": 1879
+      }
+    ],
+    "id": 8,
+    "slug": "migration-cutover-lab",
+    "track": "repair",
+    "stack": "Node.js · SQLite",
+    "accent": "#52d6ff",
+    "repo": "https://github.com/ethanchen7vm/migration-cutover-lab",
+    "demo": "https://ethanchen7vm.github.io/migration-cutover-lab/",
+    "demoAr": "https://ethanchen7vm.github.io/migration-cutover-lab/",
+    "baseline": "",
+    "checks": 12,
+    "source": "service.mjs",
+    "lines": "#L49-L61",
+    "code": "function compare() {\n  const src = manifest('docs'),\n    dst = manifest('snapshot')\n  const byID = new Map(dst.map((row) => [row[0], row]))\n  const mismatch = src\n    .filter((r) => JSON.stringify(r) !== JSON.stringify(byID.get(r[0])))\n    .map((r) => r[2])\n  for (const row of dst) if (!src.some((r) => r[0] === row[0])) mismatch.push(row[2])\n  return {\n    expected: src.length,\n    actual: dst.length,\n    valid: !mismatch.length,\n    diff: mismatch,",
+    "reason": [
+      "Compare records by ID in both directions. This catches missing entries, extra entries and a changed row with a familiar name. Cutover rechecks the comparison so an earlier green preview cannot authorize a later, different copy.",
+      "تُقارن السجلات بالمعرّف في الاتجاهين لكشف الملفات الناقصة والزائدة وتغيّر محتوى ملف بالاسم نفسه. يُعاد الفحص عند التحويل كي لا تعطي معاينة سابقة الإذن لنسخة تغيّرت."
+    ]
+  },
+  {
+    "product": "Harbor",
+    "title": [
+      "Return focus to the button that opened the dialog",
+      "إعادة التركيز إلى زر فتح الحوار"
+    ],
+    "ask": [
+      "After editing a digest schedule, a keyboard user expects to continue from Edit digest. Compare the confusing jump to a header link with a dialog that restores the starting point.",
+      "بعد تعديل موعد الموجز يتوقع مستخدم لوحة المفاتيح العودة إلى زر التحرير. قارن انتقال التركيز إلى رابط في رأس الصفحة بعودته إلى الزر الذي فتح الحوار."
+    ],
+    "decision": [
+      "The native dialog opens with focus on the frequency selector. The first and last controls wrap in both directions. The form starts from committed settings on every open. Escape and Cancel discard a draft, while Save updates the summary. All three paths restore focus in the same close handler.",
+      "يبدأ التركيز في قائمة التكرار داخل حوار HTML الأصلي. يتصل أول عنصر بآخر عنصر في الاتجاهين. يبدأ النموذج بالقيم المحفوظة عند كل فتح. يتجاهل Escape والإلغاء التعديل المؤقت، ويحدّث الحفظ الملخص. يعيد معالج الإغلاق التركيز في الحالات الثلاث."
+    ],
+    "check": [
+      "Press Enter on Edit digest, Shift+Tab back to Save and Tab forward to the selector. Change Weekly to Daily and press Escape. Weekly remains. Open again, save Daily and check the focus target after Cancel as well.",
+      "اضغط Enter على زر تحرير الموجز، ثم Shift+Tab للوصول إلى الحفظ وTab للعودة إلى القائمة. غيّر الإعداد الأسبوعي إلى يومي ثم اضغط Escape. يبقى الخيار الأسبوعي. افتح الحوار واحفظ اليومي وتحقّق من موضع التركيز بعد الإلغاء أيضًا."
+    ],
+    "scope": [
+      "The form has fixed controls and in-memory preferences. Browser checks inspect active elements and selected values. Real screen-reader announcements still need manual review.",
+      "عناصر النموذج ثابتة والتفضيلات مؤقتة. يفحص المتصفح العنصر النشط والقيم، وتظل مراجعة الإعلانات بقارئ شاشة فعلي مطلوبة."
+    ],
+    "metric": [
+      "3 exits · 1 focus target",
+      "3 طرق للإغلاق · وجهة تركيز واحدة"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Weekly digest",
+          "موجز أسبوعي"
+        ],
+        "caption": [
+          "Weekly is the committed setting. Edit digest starts the interaction.",
+          "الإعداد المحفوظ هو التكرار الأسبوعي. يبدأ التفاعل من زر تحرير الموجز."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "editor",
+        "label": [
+          "Initial focus",
+          "التركيز الأول"
+        ],
+        "caption": [
+          "The open dialog places focus in the delivery frequency selector.",
+          "عند فتح الحوار ينتقل التركيز إلى قائمة تكرار الإرسال."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "draft",
+        "label": [
+          "Unsaved choice",
+          "اختيار غير محفوظ"
+        ],
+        "caption": [
+          "Daily is now selected. The choice is still a draft until Save is pressed.",
+          "أصبح الخيار يوميًا، لكنه يظل مؤقتًا حتى الضغط على الحفظ."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "before",
+        "label": [
+          "Wrong destination",
+          "وجهة خاطئة"
+        ],
+        "caption": [
+          "Escape in the comparison sends focus to the source link in the header.",
+          "ينقل Escape التركيز في نسخة المقارنة إلى رابط الشيفرة أعلى الصفحة."
+        ],
+        "width": 1440,
+        "height": 1001
+      },
+      {
+        "id": "after",
+        "label": [
+          "Back to Edit",
+          "العودة إلى التحرير"
+        ],
+        "caption": [
+          "After Escape the focus ring returns to Edit digest and the summary still reads Weekly.",
+          "بعد الضغط على Escape يعود إطار التركيز إلى زر التحرير ويظل الملخص أسبوعيًا."
+        ],
+        "width": 1440,
+        "height": 941
+      },
+      {
+        "id": "reopen",
+        "label": [
+          "Reopen",
+          "إعادة الفتح"
+        ],
+        "caption": [
+          "After saving Daily, the dialog restores that value. Tab reaches the highlights checkbox.",
+          "بعد حفظ التكرار اليومي يستعيد الحوار القيمة ويصل Tab إلى مربع اختيار أبرز الأنشطة."
+        ],
+        "width": 1440,
+        "height": 900
+      },
+      {
+        "id": "committed",
+        "label": [
+          "Cancel safely",
+          "إلغاء آمن"
+        ],
+        "caption": [
+          "Cancel exits without undoing the previously saved daily schedule.",
+          "يغلق الإلغاء الحوار دون تغيير الموعد اليومي المحفوظ سابقًا."
+        ],
+        "width": 1440,
+        "height": 941
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile editor",
+          "المحرر على الجوال"
+        ],
+        "caption": [
+          "The same controls remain available in a narrow dialog.",
+          "تظل أدوات التحرير نفسها متاحة في الحوار الضيق."
+        ],
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "id": 9,
+    "slug": "accessible-dialog-focus",
+    "track": "accessibility",
+    "stack": "HTML dialog · Playwright · axe-core",
+    "accent": "#9fc6ff",
+    "repo": "https://github.com/ethanchen7vm/accessible-dialog-focus",
+    "demo": "https://ethanchen7vm.github.io/accessible-dialog-focus/",
+    "demoAr": "https://ethanchen7vm.github.io/accessible-dialog-focus/",
+    "baseline": "https://ethanchen7vm.github.io/accessible-dialog-focus/?baseline=1",
+    "checks": 17,
+    "source": "web/app.js",
+    "lines": "#L36-L42",
+    "code": "modal.addEventListener('cancel', () => {\n  modal.returnValue = 'cancel'\n})\nmodal.addEventListener('close', () => {\n  const saved = modal.returnValue === 'save'\n  const target = baseline ? $('#source') : open\n  target.focus({ preventScroll: true })",
+    "reason": [
+      "Escape, Cancel and Save converge on the dialog’s close event. It sends the keyboard back to the same button. Only the save action copies the draft into the displayed preference.",
+      "تلتقي مسارات الهروب والإلغاء والحفظ في حدث إغلاق الحوار. تعود لوحة المفاتيح إلى زر الفتح نفسه، ولا تُنقل المسودة إلى الإعداد المعروض إلا عند الحفظ."
+    ]
+  },
+  {
+    "product": "Field Notes",
+    "title": [
+      "Guide a reader through two form errors",
+      "توجيه المستخدم لتصحيح خطأين في النموذج"
+    ],
+    "ask": [
+      "A workshop signup already contains a valid name. The remaining work is an email and a seat count. The error summary should identify both, take the user to either field and shrink as each problem is fixed.",
+      "يتضمن طلب التسجيل اسمًا صحيحًا. يحتاج المستخدم إلى تصحيح البريد وعدد المقاعد. ينبغي أن يحدّد ملخص الأخطاء الحقلين وينقل المستخدم إلى كل منهما ويختصر القائمة بعد التصحيح."
+    ],
+    "decision": [
+      "One validation pass produces the summary links, field descriptions and invalid states. The summary receives focus on an unsuccessful submit. Editing a field removes its resolved error while preserving the places hint and values elsewhere in the form.",
+      "تنشئ عملية تحقق واحدة روابط الملخص وأوصاف الحقول وحالات الخطأ. ينتقل التركيز إلى الملخص عند تعذر الإرسال. يُحذف الخطأ بعد تصحيحه مع الاحتفاظ بتلميح عدد المقاعد وبقية القيم."
+    ],
+    "check": [
+      "Submit the sample as it is. Follow the first link with Tab and Enter, then enter sam@example.org. Follow the remaining link and enter 3. Submit again. The preview must still contain Sam Lee and the corrected fields must remain populated.",
+      "أرسل النموذج التجريبي كما هو. اتبع الرابط الأول باستخدام Tab ثم Enter وأدخل sam@example.org. انتقل إلى الرابط المتبقي وأدخل 3 ثم أرسل النموذج. يجب أن يظل اسم Sam Lee والبيانات المصححة ظاهرين."
+    ],
+    "scope": [
+      "The exercise checks email syntax and accepts one to four places. No booking or form submission leaves the page. A person using a screen reader still needs to assess the wording and announcement order.",
+      "يتحقق المثال من صيغة البريد ويقبل من مقعد واحد إلى أربعة. لا يغادر الطلب الصفحة ولا يُنشأ حجز. تحتاج صياغة الإعلانات وترتيبها إلى مراجعة فعلية بقارئ الشاشة."
+    ],
+    "metric": [
+      "2 errors → 1 → 0",
+      "خطآن ثم خطأ واحد ثم نموذج سليم"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Sample form",
+          "النموذج التجريبي"
+        ],
+        "caption": [
+          "The sample name is valid. Submit once to reveal the two corrections.",
+          "الاسم التجريبي صحيح. أرسل النموذج مرة لإظهار التصحيحين المطلوبين."
+        ],
+        "width": 1440,
+        "height": 991
+      },
+      {
+        "id": "before",
+        "label": [
+          "Generic message",
+          "رسالة عامة"
+        ],
+        "caption": [
+          "The comparison gives one generic error without identifying the fields.",
+          "تظهر في نسخة المقارنة رسالة عامة لا تحدّد الحقول التي تحتاج إلى تصحيح."
+        ],
+        "width": 1440,
+        "height": 1051
+      },
+      {
+        "id": "after",
+        "label": [
+          "Linked summary",
+          "ملخص بروابط"
+        ],
+        "caption": [
+          "The summary receives focus. Two actionable links name the fields and describe the corrections.",
+          "يتلقى الملخص التركيز ويظهر رابطان يحددان الحقلين وطريقة التصحيح."
+        ],
+        "width": 1440,
+        "height": 1032
+      },
+      {
+        "id": "focus",
+        "label": [
+          "Jump to email",
+          "الوصول إلى البريد"
+        ],
+        "caption": [
+          "Following the first link moves focus directly to the email input and connects its inline error.",
+          "ينقل الرابط الأول التركيز مباشرة إلى حقل البريد المرتبط برسالة الخطأ."
+        ],
+        "width": 1440,
+        "height": 1032
+      },
+      {
+        "id": "oneleft",
+        "label": [
+          "One remaining",
+          "خطأ واحد متبقٍ"
+        ],
+        "caption": [
+          "The valid email stays in place. The remaining link targets the number of places.",
+          "يبقى البريد الصحيح في النموذج ويشير الرابط المتبقي إلى عدد المقاعد."
+        ],
+        "width": 1440,
+        "height": 991
+      },
+      {
+        "id": "success",
+        "label": [
+          "Preview ready",
+          "المعاينة جاهزة"
+        ],
+        "caption": [
+          "The local confirmation names Sam Lee and three places. The entered values are still visible.",
+          "تذكر المعاينة المحلية اسم Sam Lee وثلاثة مقاعد وتظل القيم المدخلة ظاهرة."
+        ],
+        "width": 1440,
+        "height": 991
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile summary",
+          "الملخص على الجوال"
+        ],
+        "caption": [
+          "After Reset the default example can be tried again on a phone.",
+          "بعد إعادة الضبط يمكن تجربة المثال من جديد على شاشة الهاتف."
+        ],
+        "width": 390,
+        "height": 1199
+      }
+    ],
+    "id": 10,
+    "slug": "accessible-form-recovery",
+    "track": "accessibility",
+    "stack": "HTML forms · Playwright · axe-core",
+    "accent": "#66ebc6",
+    "repo": "https://github.com/ethanchen7vm/accessible-form-recovery",
+    "demo": "https://ethanchen7vm.github.io/accessible-form-recovery/",
+    "demoAr": "https://ethanchen7vm.github.io/accessible-form-recovery/",
+    "baseline": "https://ethanchen7vm.github.io/accessible-form-recovery/?baseline=1",
+    "checks": 12,
+    "source": "web/app.js",
+    "lines": "#L33-L43",
+    "code": "const help = id === 'places' ? ['hint'] : []\nif (message) {\n  el.setAttribute('aria-invalid', 'true')\n  help.push(msg.id)\n  const link = document.createElement('a')\n  link.href = '#' + id\n  link.textContent = el.labels[0].textContent + ' — ' + message\n  link.onclick = (e) => {\n    e.preventDefault()\n    el.focus()\n  }",
+    "reason": [
+      "An invalid field can need a hint and an error at the same time. Build its description from both IDs, and regenerate the error links from the remaining invalid controls after each edit.",
+      "قد يحتاج الحقل إلى تلميح ورسالة خطأ معًا. يضم وصفه معرّفي النصين، وتُعاد صياغة روابط ملخص الأخطاء عند كل تعديل حسب الحقول التي ما زالت تحتاج إلى تصحيح."
+    ]
+  },
+  {
+    "product": "Relay",
+    "title": [
+      "Retry an upload without moving focus",
+      "إعادة محاولة الرفع دون نقل التركيز"
+    ],
+    "ask": [
+      "A sample transfer stops at 60%. The same button should become Retry, the status should explain the interruption and a second activation should leave the delivery count at one.",
+      "يتوقف رفع تجريبي عند 60٪. ينبغي أن يتيح الزر نفسه إعادة المحاولة وأن توضح رسالة الحالة سبب التوقف، مع بقاء عدد الملفات المسلّمة واحدًا عند تكرار الضغط."
+    ],
+    "decision": [
+      "The progress element carries the numeric percentage. A persistent status region describes milestones. The action remains focusable while a state check ignores repeated activation during a transfer or after completion. Reset cancels the outstanding timer and clears the event list.",
+      "يعرض عنصر التقدم النسبة الرقمية وتصف منطقة حالة ثابتة المراحل المهمة. يظل الزر قابلًا للتركيز وتتجاهل آلية الحالة الضغط المتكرر أثناء النقل وبعد اكتماله. تلغي إعادة الضبط المؤقت وتفرغ سجل الأحداث."
+    ],
+    "check": [
+      "Start with interruption enabled. At 60%, press Enter twice. Focus should remain on the same control, four events should describe one delivery and progress should reach 100%. Reset while running, wait and check that progress stays at zero.",
+      "ابدأ مع تفعيل الانقطاع. اضغط Enter مرتين عند 60٪. يجب أن يبقى التركيز على الزر نفسه ويظهر أربعة أحداث لتسليم واحد وتصل النسبة إلى 100٪. أعد الضبط أثناء النقل وتحقّق من بقاء النسبة صفرًا."
+    ],
+    "scope": [
+      "The file and network are simulated by a timer. The checks cover DOM state and focus. The timing and clarity of speech require real assistive technology.",
+      "يحاكي مؤقّت الملف والشبكة. تشمل الاختبارات حالة عناصر الصفحة والتركيز، ويحتاج توقيت النطق ووضوحه إلى تقنية مساعدة فعلية."
+    ],
+    "metric": [
+      "60% pause · 1 delivery",
+      "توقف عند 60٪ · تسليم واحد"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Start transfer",
+          "بدء النقل"
+        ],
+        "caption": [
+          "A sample PDF is ready. The interruption option is enabled by default.",
+          "ملف PDF تجريبي جاهز وخيار الانقطاع مفعّل افتراضيًا."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "before",
+        "label": [
+          "Focus lost",
+          "فقدان التركيز"
+        ],
+        "caption": [
+          "The comparison moves focus to Reset and removes the status role when the transfer pauses.",
+          "تنقل نسخة المقارنة التركيز إلى إعادة الضبط وتفتقر رسالة التوقف إلى دور الحالة."
+        ],
+        "width": 1440,
+        "height": 1057
+      },
+      {
+        "id": "after",
+        "label": [
+          "Ready to retry",
+          "جاهز للمحاولة"
+        ],
+        "caption": [
+          "The repaired button retains focus at 60%. The message explains how to proceed.",
+          "يبقى التركيز على زر المحاولة عند 60٪ وتوضح الرسالة الخطوة التالية."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "resumed",
+        "label": [
+          "Resume",
+          "استئناف النقل"
+        ],
+        "caption": [
+          "The same control starts a second attempt from the saved percentage.",
+          "يستأنف الزر نفسه المحاولة الثانية من النسبة المحفوظة."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "delivered",
+        "label": [
+          "One delivery",
+          "تسليم واحد"
+        ],
+        "caption": [
+          "Four milestones record start, interruption, retry and completion. Only one file was delivered.",
+          "تسجل المراحل الأربع البدء والانقطاع والاستئناف والاكتمال مع تسليم ملف واحد."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "direct",
+        "label": [
+          "Reset",
+          "إعادة الضبط"
+        ],
+        "caption": [
+          "Reset clears the history. The interruption can now be disabled.",
+          "تمسح إعادة الضبط سجل الأحداث ويمكن بعدها تعطيل الانقطاع."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "finished",
+        "label": [
+          "Direct completion",
+          "اكتمال مباشر"
+        ],
+        "caption": [
+          "Without an interruption the history contains only a start and a completion.",
+          "عند تعطيل الانقطاع يقتصر السجل على البدء والاكتمال."
+        ],
+        "width": 1440,
+        "height": 998
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile progress",
+          "التقدم على الجوال"
+        ],
+        "caption": [
+          "The final delivery count and status remain visible in the mobile layout.",
+          "يظل عدد الملفات المسلّمة والحالة ظاهرين على الهاتف."
+        ],
+        "width": 390,
+        "height": 1196
+      }
+    ],
+    "id": 11,
+    "slug": "accessible-upload-status",
+    "track": "accessibility",
+    "stack": "JavaScript · Playwright · axe-core",
+    "accent": "#d8abff",
+    "repo": "https://github.com/ethanchen7vm/accessible-upload-status",
+    "demo": "https://ethanchen7vm.github.io/accessible-upload-status/",
+    "demoAr": "https://ethanchen7vm.github.io/accessible-upload-status/",
+    "baseline": "https://ethanchen7vm.github.io/accessible-upload-status/?baseline=1",
+    "checks": 13,
+    "source": "web/app.js",
+    "lines": "#L52-L59",
+    "code": "if (next === 60 && interrupt) {\n  clearInterval(timer)\n  phase = 'error'\n  display('Upload paused at 60%. Retry to continue.', 'error')\n  record('Interrupted at 60%.')\n  action.removeAttribute('aria-disabled')\n  action.textContent = 'Retry upload'\n  if (baseline) $('#reset').focus()",
+    "reason": [
+      "Progress can change many times between meaningful updates. The numeric bar takes each tick. A separate status region describes milestones. The same action remains available for retry, so a keyboard user can continue in place.",
+      "تتغير النسبة مرات كثيرة بين الأحداث المهمة. يتابع شريط التقدم كل زيادة، بينما تصف منطقة الحالة المحطات الرئيسية. يظل زر الإجراء نفسه متاحًا لإعادة المحاولة من موضع التركيز الحالي."
+    ]
+  },
+  {
+    "product": "Parcel",
+    "title": [
+      "Find the total and receipt at 400% zoom",
+      "العثور على المبلغ والإيصال عند تكبير الصفحة 400٪"
+    ],
+    "ask": [
+      "An order page can lose the price and download button off the edge of a narrow screen. Follow order PC-2048 from its timeline to the $124 total and the receipt at high zoom.",
+      "قد يخرج المبلغ وزر التنزيل عن حافة الشاشة الضيقة. تتبّع الطلب PC-2048 من مراحل الشحن إلى المجموع البالغ 124 دولارًا والإيصال عند التكبير."
+    ],
+    "decision": [
+      "The fixed-width comparison holds two columns at a minimum of 925 pixels. The repaired layout lets the content stack and long identifiers wrap. The tracking control and receipt remain in document order. A separate check starts two disposable browser profiles with different page zoom settings.",
+      "تفرض نسخة المقارنة عمودين بعرض أدنى 925 بكسل. يسمح التخطيط المعدّل بترتيب المحتوى رأسيًا والتفاف المعرّفات الطويلة. يحتفظ التتبع والإيصال بترتيبهما. يستخدم اختبار آخر جلستين مؤقتتين بمستويين مختلفين لتكبير الصفحة."
+    ],
+    "check": [
+      "At 320 CSS pixels, enlarge text and open tracking. Confirm $128 plus $8 shipping less $12 equals $124. Tab to the receipt, check focus in forced colors and press Enter. The zoom check measures 1,264 CSS pixels at normal size and 316 at 400%.",
+      "كبّر النص وافتح التتبع بعرض 320 بكسل. تحقّق من جمع 128 و8 للشحن وطرح 12 للخصم ليبقى 124 دولارًا. انتقل إلى الإيصال بمفتاح Tab وافحص التركيز مع الألوان المفروضة ثم اضغط Enter. انخفض العرض الفعلي من 1,264 إلى 316 بكسل عند تكبير الصفحة 400٪."
+    ],
+    "scope": [
+      "The order and receipt are synthetic. The 400% check uses real Chromium page zoom. The forced-colors check is emulated. Native display themes and magnifier workflows still need manual review.",
+      "الطلب والإيصال تجريبيان. يستخدم اختبار 400٪ تكبير الصفحة الفعلي في Chromium مع محاكاة الألوان المفروضة في اختبار منفصل. لا تزال المراجعة اليدوية لأنماط العرض الأصلية والمكبّر مطلوبة."
+    ],
+    "metric": [
+      "400% zoom · 0 px overflow",
+      "تكبير 400٪ · دون تجاوز أفقي"
+    ],
+    "frames": [
+      {
+        "id": "overview",
+        "label": [
+          "Full order",
+          "الطلب كاملًا"
+        ],
+        "caption": [
+          "The wider layout presents the shipment and order summary side by side.",
+          "يعرض التخطيط الواسع الشحنة وملخص الطلب جنبًا إلى جنب."
+        ],
+        "width": 1440,
+        "height": 1012
+      },
+      {
+        "id": "before",
+        "label": [
+          "Clipped at 320",
+          "اقتطاع عند 320"
+        ],
+        "caption": [
+          "The comparison keeps a desktop grid at phone width. The right column is off-screen.",
+          "تحتفظ نسخة المقارنة بشبكة الحاسوب على الجوال فيخرج العمود الأيمن عن الشاشة."
+        ],
+        "width": 320,
+        "height": 900
+      },
+      {
+        "id": "after",
+        "label": [
+          "Reflow at 320",
+          "إعادة التدفق"
+        ],
+        "caption": [
+          "The same viewport now follows a single vertical reading path. The rest of the order is below the fold.",
+          "يتبع العرض نفسه مسار قراءة رأسيًا واحدًا وتظهر بقية التفاصيل عند التمرير لأسفل."
+        ],
+        "width": 320,
+        "height": 900
+      },
+      {
+        "id": "expanded",
+        "label": [
+          "Larger text",
+          "نص أكبر"
+        ],
+        "caption": [
+          "The order changes layout when text is enlarged and the tracking panel opens.",
+          "يتكيّف التخطيط مع تكبير النص وفتح لوحة التتبع."
+        ],
+        "width": 1440,
+        "height": 2375
+      },
+      {
+        "id": "narrow",
+        "label": [
+          "Full narrow page",
+          "الصفحة الضيقة كاملة"
+        ],
+        "caption": [
+          "This full-height capture shows the complete timeline, price breakdown and receipt at 320 CSS pixels.",
+          "تعرض اللقطة الكاملة مراحل التوصيل والتكلفة والإيصال بعرض 320 بكسل."
+        ],
+        "width": 320,
+        "height": 3575
+      },
+      {
+        "id": "forced-colors",
+        "label": [
+          "Forced colors",
+          "ألوان مفروضة"
+        ],
+        "caption": [
+          "The browser emulates forced colors. Keyboard focus lands on the receipt action.",
+          "يحاكي المتصفح الألوان المفروضة ويصل تركيز لوحة المفاتيح إلى زر الإيصال."
+        ],
+        "width": 320,
+        "height": 3583
+      },
+      {
+        "id": "zoom-400",
+        "label": [
+          "Page zoom",
+          "تكبير الصفحة"
+        ],
+        "caption": [
+          "At 400% zoom the content viewport measures 316 CSS pixels. The total and focused receipt button fit horizontally.",
+          "عند تكبير 400٪ يصبح عرض المحتوى 316 بكسل ويظهر المجموع وزر الإيصال دون تمرير أفقي."
+        ],
+        "width": 316,
+        "height": 216
+      },
+      {
+        "id": "downloaded",
+        "label": [
+          "Receipt prepared",
+          "تجهيز الإيصال"
+        ],
+        "caption": [
+          "Pressing Enter prepares sample-PC-2048.txt while the tracking details remain expanded.",
+          "يجهّز الضغط على Enter الملف sample-PC-2048.txt وتظل تفاصيل التتبع مفتوحة."
+        ],
+        "width": 320,
+        "height": 3691
+      },
+      {
+        "id": "mobile",
+        "label": [
+          "Mobile layout",
+          "تخطيط الجوال"
+        ],
+        "caption": [
+          "At 390 pixels the restored text size and tracking details still fit the phone.",
+          "بعرض 390 بكسل يظل حجم النص العادي وتفاصيل التتبع مناسبين لشاشة الهاتف."
+        ],
+        "width": 390,
+        "height": 1608
+      }
+    ],
+    "id": 12,
+    "slug": "low-vision-order-view",
+    "track": "accessibility",
+    "stack": "CSS Grid · Playwright · axe-core",
+    "accent": "#ffbc66",
+    "repo": "https://github.com/ethanchen7vm/low-vision-order-view",
+    "demo": "https://ethanchen7vm.github.io/low-vision-order-view/",
+    "demoAr": "https://ethanchen7vm.github.io/low-vision-order-view/",
+    "baseline": "https://ethanchen7vm.github.io/low-vision-order-view/?baseline=1",
+    "checks": 10,
+    "source": "web/style.css",
+    "lines": "#L291-L296",
+    "code": ".columns {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(min(100%, 25em), 1fr));\n  align-items: start;\n  gap: 1.4rem;\n}",
+    "reason": [
+      "The grid prefers a 25em column, capped at the available width. Narrow windows can collapse to one column even when text is enlarged. The focus and receipt checks make sure a usable action survives the rearrangement.",
+      "تفضّل الشبكة عمودًا بعرض 25em بحد أقصى يساوي المساحة المتاحة. يمكن أن يتحول التخطيط إلى عمود واحد مع تكبير النص. يختبر المثال الوصول إلى الإيصال وبقاء التركيز ظاهرًا."
+    ]
+  }
+]

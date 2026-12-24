@@ -1,0 +1,11 @@
+{
+  "name": "ethan-verismetric-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node gallery/build.mjs",
+    "test": "node --test gallery/verify.mjs",
+    "start": "node gallery/serve.mjs"
+  },
+  "engines": { "node": ">=22" }
+}
