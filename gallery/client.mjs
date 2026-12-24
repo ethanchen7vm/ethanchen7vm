@@ -48,7 +48,7 @@ function initBook(book) {
         url.hash = 'cases'
         history.replaceState(null, '', url)
       }
-      all('[data-other-lang]').forEach((link) => {
+      document.querySelectorAll('[data-other-lang]').forEach((link) => {
         const alt = new URL(link.href)
         if (track === 'all') alt.searchParams.delete('track')
         else alt.searchParams.set('track', track)
@@ -83,7 +83,7 @@ function initBook(book) {
       const url = new URL(location.href)
       url.hash = hash
       history.replaceState(null, '', url)
-      all('[data-other-lang]').forEach((link) => {
+      document.querySelectorAll('[data-other-lang]').forEach((link) => {
         link.hash = hash
       })
     }
@@ -219,7 +219,7 @@ function initBook(book) {
       if (n < 0 && hash !== 'compare') return
       if (n >= 0) select(n, false)
       setCompare(hash === 'compare', false)
-      all('[data-other-lang]').forEach((link) => {
+      document.querySelectorAll('[data-other-lang]').forEach((link) => {
         link.hash = hash
       })
       requestAnimationFrame(() => viewer.scrollIntoView({ block: 'start', behavior: 'instant' }))
