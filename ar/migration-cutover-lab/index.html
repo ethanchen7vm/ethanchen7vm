@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Release Room · كشف اختلاف الملفات قبل تحويل القراءة | VerisMetric</title>
-  <meta name="description" content="يعرض طرفا الترحيل اثني عشر ملفًا، لكن محتوى أحد الملفات مختلف. قارن هذه الحالة بملف مفقود ثم جرّب تحويل القراءة إلى النسخة المطابقة والعودة إلى المصدر.">
+  <title>Release Room · اختبار نقل الملفات والتراجع | VerisMetric</title>
+  <meta name="description" content="قارن 12 ملفًا بعد النسخ واكشف اختلافًا لم يظهر عند العدّ. جرّب التحويل للقراءة فقط ثم العودة إلى المصدر ببيانات تجريبية.">
   <link rel="canonical" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/migration-cutover-lab/">
   <link rel="alternate" hreflang="en" href="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <link rel="alternate" hreflang="ar" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/migration-cutover-lab/">
   <link rel="alternate" hreflang="x-default" href="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <link rel="icon" type="image/svg+xml" href="/ethanchen7vm/assets/art/mark.svg">
   <meta name="theme-color" content="#07162b">
-  <meta property="og:title" content="Release Room · كشف اختلاف الملفات قبل تحويل القراءة | VerisMetric">
-  <meta property="og:description" content="يعرض طرفا الترحيل اثني عشر ملفًا، لكن محتوى أحد الملفات مختلف. قارن هذه الحالة بملف مفقود ثم جرّب تحويل القراءة إلى النسخة المطابقة والعودة إلى المصدر.">
+  <meta property="og:title" content="Release Room · اختبار نقل الملفات والتراجع | VerisMetric">
+  <meta property="og:description" content="قارن 12 ملفًا بعد النسخ واكشف اختلافًا لم يظهر عند العدّ. جرّب التحويل للقراءة فقط ثم العودة إلى المصدر ببيانات تجريبية.">
   <meta property="og:url" content="https://ethanchen7vm.github.io/ethanchen7vm/ar/migration-cutover-lab/">
   <meta property="og:site_name" content="Ethan at VerisMetric">
   <meta property="og:type" content="website">
@@ -72,7 +72,7 @@
         <div class="vb-toolbar">
           <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ 07</span></span>
           <div class="vb-controls vb-js">
-            <button type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> قارن</button>
+            <button id="compare" type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> قارن</button>
             <button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
             <button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
           </div>
@@ -120,7 +120,7 @@
           <a data-raw href="https://ethanchen7vm.github.io/migration-cutover-lab/media/overview.png" aria-label="افتح الصورة الأصلية"><svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
           <button type="button" data-close autofocus aria-label="إغلاق"><svg aria-hidden="true" class="vb-icon vb-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
         </div>
-        <div class="vb-canvas" tabindex="0" role="region" aria-label="لقطة الشاشة" dir="ltr"><img alt=""></div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="لقطة الشاشة" dir="ltr"><img src="https://ethanchen7vm.github.io/migration-cutover-lab/media/overview.png" alt="تبدأ الوجهة فارغة وتأتي القراءات من المجموعة الأصلية."></div>
         <div class="vb-modal-bottom"><button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
           <p role="status"></p><button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button></div>
       </dialog>

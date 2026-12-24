@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Release Room · Catch a bad copy before switching traffic | VerisMetric</title>
-  <meta name="description" content="Both sides of a migration show twelve files. One of those files contains different bytes. Compare it with a missing file, then rehearse switching reads to a verified copy and back again.">
+  <title>Release Room · Migration and rollback lab | VerisMetric</title>
+  <meta name="description" content="Compare twelve copied files, catch a change hidden by matching counts and rehearse a read-only switch and rollback with sample data.">
   <link rel="canonical" href="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <link rel="alternate" hreflang="en" href="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <link rel="alternate" hreflang="ar" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/migration-cutover-lab/">
   <link rel="alternate" hreflang="x-default" href="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <link rel="icon" type="image/svg+xml" href="/ethanchen7vm/assets/art/mark.svg">
   <meta name="theme-color" content="#07162b">
-  <meta property="og:title" content="Release Room · Catch a bad copy before switching traffic | VerisMetric">
-  <meta property="og:description" content="Both sides of a migration show twelve files. One of those files contains different bytes. Compare it with a missing file, then rehearse switching reads to a verified copy and back again.">
+  <meta property="og:title" content="Release Room · Migration and rollback lab | VerisMetric">
+  <meta property="og:description" content="Compare twelve copied files, catch a change hidden by matching counts and rehearse a read-only switch and rollback with sample data.">
   <meta property="og:url" content="https://ethanchen7vm.github.io/ethanchen7vm/migration-cutover-lab/">
   <meta property="og:site_name" content="Ethan at VerisMetric">
   <meta property="og:type" content="website">
@@ -72,7 +72,7 @@
         <div class="vb-toolbar">
           <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ 07</span></span>
           <div class="vb-controls vb-js">
-            <button type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> Compare</button>
+            <button id="compare" type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> Compare</button>
             <button type="button" data-back aria-label="Previous screen"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
             <button type="button" data-forward aria-label="Next screen"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
           </div>
@@ -120,7 +120,7 @@
           <a data-raw href="https://ethanchen7vm.github.io/migration-cutover-lab/media/overview.png" aria-label="Open original image"><svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
           <button type="button" data-close autofocus aria-label="Close"><svg aria-hidden="true" class="vb-icon vb-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
         </div>
-        <div class="vb-canvas" tabindex="0" role="region" aria-label="Screenshot" dir="ltr"><img alt=""></div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="Screenshot" dir="ltr"><img src="https://ethanchen7vm.github.io/migration-cutover-lab/media/overview.png" alt="The target starts empty. Reads come from the original collection."></div>
         <div class="vb-modal-bottom"><button type="button" data-back aria-label="Previous screen"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
           <p role="status"></p><button type="button" data-forward aria-label="Next screen"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button></div>
       </dialog>

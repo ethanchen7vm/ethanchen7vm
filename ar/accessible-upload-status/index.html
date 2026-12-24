@@ -3,16 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Relay · إعادة محاولة الرفع دون نقل التركيز | VerisMetric</title>
-  <meta name="description" content="يتوقف رفع تجريبي عند 60٪. ينبغي أن يتيح الزر نفسه إعادة المحاولة وأن توضح رسالة الحالة سبب التوقف، مع بقاء عدد الملفات المسلّمة واحدًا عند تكرار الضغط.">
+  <title>Relay · إعادة المحاولة دون فقدان التركيز | VerisMetric</title>
+  <meta name="description" content="أوقف رفعًا تجريبيًا عند 60٪ ثم أعد المحاولة بلوحة المفاتيح. راجع رسائل الحالة وتحديثات التقدم والتحقق من التسليم مرة واحدة.">
   <link rel="canonical" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/accessible-upload-status/">
   <link rel="alternate" hreflang="en" href="https://ethanchen7vm.github.io/ethanchen7vm/accessible-upload-status/">
   <link rel="alternate" hreflang="ar" href="https://ethanchen7vm.github.io/ethanchen7vm/ar/accessible-upload-status/">
   <link rel="alternate" hreflang="x-default" href="https://ethanchen7vm.github.io/ethanchen7vm/accessible-upload-status/">
   <link rel="icon" type="image/svg+xml" href="/ethanchen7vm/assets/art/mark.svg">
   <meta name="theme-color" content="#07162b">
-  <meta property="og:title" content="Relay · إعادة محاولة الرفع دون نقل التركيز | VerisMetric">
-  <meta property="og:description" content="يتوقف رفع تجريبي عند 60٪. ينبغي أن يتيح الزر نفسه إعادة المحاولة وأن توضح رسالة الحالة سبب التوقف، مع بقاء عدد الملفات المسلّمة واحدًا عند تكرار الضغط.">
+  <meta property="og:title" content="Relay · إعادة المحاولة دون فقدان التركيز | VerisMetric">
+  <meta property="og:description" content="أوقف رفعًا تجريبيًا عند 60٪ ثم أعد المحاولة بلوحة المفاتيح. راجع رسائل الحالة وتحديثات التقدم والتحقق من التسليم مرة واحدة.">
   <meta property="og:url" content="https://ethanchen7vm.github.io/ethanchen7vm/ar/accessible-upload-status/">
   <meta property="og:site_name" content="Ethan at VerisMetric">
   <meta property="og:type" content="website">
@@ -72,7 +72,7 @@
         <div class="vb-toolbar">
           <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ 08</span></span>
           <div class="vb-controls vb-js">
-            <button type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> قارن</button>
+            <button id="compare" type="button" data-compare aria-pressed="false"><svg aria-hidden="true" class="vb-icon vb-compare" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5H3v14h7M14 5h7v14h-7M12 2v20"/></svg> قارن</button>
             <button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
             <button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button>
           </div>
@@ -123,7 +123,7 @@
           <a data-raw href="https://ethanchen7vm.github.io/accessible-upload-status/media/overview.png" aria-label="افتح الصورة الأصلية"><svg aria-hidden="true" class="vb-icon vb-out" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></a>
           <button type="button" data-close autofocus aria-label="إغلاق"><svg aria-hidden="true" class="vb-icon vb-close" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
         </div>
-        <div class="vb-canvas" tabindex="0" role="region" aria-label="لقطة الشاشة" dir="ltr"><img alt=""></div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="لقطة الشاشة" dir="ltr"><img src="https://ethanchen7vm.github.io/accessible-upload-status/media/overview.png" alt="ملف PDF تجريبي جاهز وخيار الانقطاع مفعّل افتراضيًا."></div>
         <div class="vb-modal-bottom"><button type="button" data-back aria-label="اللقطة السابقة"><svg aria-hidden="true" class="vb-icon vb-prev" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12H3M10 5l-7 7 7 7"/></svg></button>
           <p role="status"></p><button type="button" data-forward aria-label="اللقطة التالية"><svg aria-hidden="true" class="vb-icon vb-next" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M14 5l7 7-7 7"/></svg></button></div>
       </dialog>
