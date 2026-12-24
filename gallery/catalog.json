@@ -134,6 +134,14 @@
     "reason": [
       "React treats a different key as a different shop. Only Reset increments rev. Both language buttons now lead to the same mounted component, so the basket and favorites share one lifetime.",
       "يتعامل React مع تغيّر المفتاح كمثيل متجر جديد. زر إعادة الضبط وحده يزيد قيمة rev، فيبقى مثيل المتجر نفسه عند تبديل اللغة وتحتفظ السلة والمفضلة بحالتهما."
+    ],
+    "shortTitle": [
+      "Arabic cart state",
+      "حفظ السلة عند تبديل اللغة"
+    ],
+    "summary": [
+      "Switch a React shop to Arabic with three items worth SAR 3,437. Compare the reset and the repair, then check the code and browser tests.",
+      "بدّل واجهة متجر React إلى العربية وفي السلة ثلاثة منتجات بقيمة 3,437 ريالًا. قارن النتيجتين وراجع الكود واختبارات المتصفح."
     ]
   },
   {
@@ -271,6 +279,14 @@
     "reason": [
       "Search the invoice record before formatting its visible label. Both customer spellings and the ID remain available when the direction changes. The invoice number, phone and amount have their own text direction.",
       "يجري البحث في سجل الفاتورة قبل تنسيق النص المعروض. يظل الاسم باللغتين ورقم الفاتورة متاحًا بعد تغيير الاتجاه، وتُعزل أرقام الفاتورة والهاتف والمبلغ عن النص المحيط."
+    ],
+    "shortTitle": [
+      "Bilingual invoice search",
+      "البحث عن فاتورة باللغتين"
+    ],
+    "summary": [
+      "Create an invoice in English, then find the same ID, customer and amount in Arabic. See the field validation, React code and test results.",
+      "أنشئ فاتورة بالإنجليزية ثم ابحث عن رقمها ومبلغها واسم العميل بالعربية. اطّلع على التحقق من الحقول والكود ونتائج الاختبار."
     ]
   },
   {
@@ -408,6 +424,14 @@
     "reason": [
       "An ordinary link loads a fresh page. Writing each edit to session storage lets the next route read it after mounting. The inquiry waits for this step to finish before accepting input.",
       "يفتح الرابط العادي صفحة جديدة. تُحفظ كل قيمة في تخزين الجلسة ليقرأها المسار التالي عند التحميل. ينتظر نموذج الطلب اكتمال الاستعادة قبل السماح بالإدخال."
+    ],
+    "shortTitle": [
+      "Next.js Arabic quote routes",
+      "طلب عرض سعر بالعربية في Next.js"
+    ],
+    "summary": [
+      "Open a product link, enter 12 units and move the quote to Arabic. Inspect the Next.js routes and the test for draft recovery on reload.",
+      "افتح صفحة المنتج واطلب 12 وحدة وانتقل إلى العربية. راجع مسارات Next.js واختبار استعادة المسودة بعد إعادة التحميل."
     ]
   },
   {
@@ -545,6 +569,14 @@
     "reason": [
       "Each seat ID maps to a point in an 840 × 490 coordinate system. Two offsets reserve the aisles. Wrapping the physical map in a left-to-right container keeps those coordinates stable while labels and checkout follow the page language.",
       "يرتبط كل مقعد بإحداثيات ضمن مساحة 840 × 490. تترك إزاحتان مكانًا للممرين. يحافظ الاتجاه الثابت للخريطة على موقع المقعد بينما تتبع التسميات وملخص الحجز لغة الصفحة."
+    ],
+    "shortTitle": [
+      "RTL theatre seating",
+      "ثبات خريطة المقاعد بالعربية"
+    ],
+    "summary": [
+      "Pick four adjoining seats and switch the page to Arabic. Compare the seat geometry and ticket total in a 144-seat SVG theatre.",
+      "اختر أربعة مقاعد متجاورة وبدّل اللغة إلى العربية. قارن مواقع المقاعد ومجموع التذكرة على خريطة مسرح تضم 144 مقعدًا."
     ]
   },
   {
@@ -682,6 +714,14 @@
     "reason": [
       "The service returns a fresh database read after a valid write. The client keeps the unsaved name separate. A second browser window is useful here because a local success message could simply echo the draft.",
       "تعيد الخدمة قراءة قاعدة البيانات بعد الحفظ الناجح. يحتفظ المتصفح بالمسودة منفصلة. تفيد نافذة ثانية في التحقق من القيمة لأن رسالة النجاح قد تكرر ما كتبه المستخدم فقط."
+    ],
+    "shortTitle": [
+      "Interrupted save recovery",
+      "استعادة الحفظ بعد انقطاع الاتصال"
+    ],
+    "summary": [
+      "Simulate a failed save and check the retried name from a second window. Review stale search handling and the local SQLite persistence test.",
+      "جرّب انقطاع الحفظ وتحقّق من الاسم بعد إعادة المحاولة في نافذة ثانية. راجع معالجة نتائج البحث واختبار الحفظ المحلي باستخدام SQLite."
     ]
   },
   {
@@ -819,6 +859,14 @@
     "reason": [
       "The folder and the single-file route share a membership check. A remembered file ID still has to match both the current organization and the reviewer’s current access. The role picker supplies sample identities.",
       "يتحقق مسارا المجلد والملف من العضوية في كل طلب. يجب أن ينتمي الملف إلى المؤسسة الحالية وأن تظل صلاحية المراجع سارية حتى مع معرفة رقم الملف. الأدوار هنا للتجربة."
+    ],
+    "shortTitle": [
+      "Reviewer access after revocation",
+      "سحب صلاحية الوصول إلى الملفات"
+    ],
+    "summary": [
+      "Revoke a reviewer and inspect the file list. A separate local SQLite test checks an earlier file link after membership changes.",
+      "اسحب صلاحية المراجع وتحقّق من قائمة الملفات. يختبر مثال SQLite المحلي الوصول إلى ملف سبق عرضه بعد تغيّر العضوية."
     ]
   },
   {
@@ -956,6 +1004,14 @@
     "reason": [
       "The event row answers “Have I seen this delivery?” The ledger row answers “Has this order funded the account?” A transaction writes them together. Retaining both keys lets the log show two different deliveries for a single credit.",
       "يسجل جدول الأحداث ما إذا كان الإشعار قد وصل من قبل، بينما يسجل دفتر الرصيد ما إذا كان الطلب قد أضاف رصيدًا. تُكتب القيمتان في معاملة واحدة ليُحفظ إشعاران مختلفان مع إضافة واحدة."
+    ],
+    "shortTitle": [
+      "One grant per paid order",
+      "إضافة الرصيد مرة لكل طلب"
+    ],
+    "summary": [
+      "Replay synthetic payment events for the same order. Check one credit grant, a debit and a rollback in the local SQLite ledger.",
+      "أعد إرسال إشعارات دفع تجريبية لطلب واحد. راجع إضافة الرصيد والخصم والتراجع عن المعاملة في دفتر SQLite المحلي."
     ]
   },
   {
@@ -1093,6 +1149,14 @@
     "reason": [
       "Compare records by ID in both directions. This catches missing entries, extra entries and a changed row with a familiar name. Cutover rechecks the comparison so an earlier green preview cannot authorize a later, different copy.",
       "تُقارن السجلات بالمعرّف في الاتجاهين لكشف الملفات الناقصة والزائدة وتغيّر محتوى ملف بالاسم نفسه. يُعاد الفحص عند التحويل كي لا تعطي معاينة سابقة الإذن لنسخة تغيّرت."
+    ],
+    "shortTitle": [
+      "Migration and rollback lab",
+      "اختبار نقل الملفات والتراجع"
+    ],
+    "summary": [
+      "Compare twelve copied files, catch a change hidden by matching counts and rehearse a read-only switch and rollback with sample data.",
+      "قارن 12 ملفًا بعد النسخ واكشف اختلافًا لم يظهر عند العدّ. جرّب التحويل للقراءة فقط ثم العودة إلى المصدر ببيانات تجريبية."
     ]
   },
   {
@@ -1243,6 +1307,14 @@
     "reason": [
       "Escape, Cancel and Save converge on the dialog’s close event. It sends the keyboard back to the same button. Only the save action copies the draft into the displayed preference.",
       "تلتقي مسارات الهروب والإلغاء والحفظ في حدث إغلاق الحوار. تعود لوحة المفاتيح إلى زر الفتح نفسه، ولا تُنقل المسودة إلى الإعداد المعروض إلا عند الحفظ."
+    ],
+    "shortTitle": [
+      "Keyboard focus in dialogs",
+      "تركيز لوحة المفاتيح في الحوار"
+    ],
+    "summary": [
+      "Use a native dialog by keyboard. Check where focus goes after Escape, Cancel and Save with screenshots, code and Playwright tests.",
+      "جرّب الحوار بلوحة المفاتيح وتتبّع موضع التركيز بعد الهروب والإلغاء والحفظ عبر اللقطات والكود واختبارات Playwright."
     ]
   },
   {
@@ -1380,6 +1452,14 @@
     "reason": [
       "An invalid field can need a hint and an error at the same time. Build its description from both IDs, and regenerate the error links from the remaining invalid controls after each edit.",
       "قد يحتاج الحقل إلى تلميح ورسالة خطأ معًا. يضم وصفه معرّفي النصين، وتُعاد صياغة روابط ملخص الأخطاء عند كل تعديل حسب الحقول التي ما زالت تحتاج إلى تصحيح."
+    ],
+    "shortTitle": [
+      "Accessible form recovery",
+      "تصحيح أخطاء النموذج"
+    ],
+    "summary": [
+      "Correct a registration using linked errors. Inspect keyboard focus, retained hints and the two-step recovery test in a browser demo.",
+      "صحّح التسجيل باستخدام روابط ملخص الأخطاء. تتبّع موضع التركيز وظهور التلميحات واختبار تصحيح الحقول في المتصفح."
     ]
   },
   {
@@ -1530,6 +1610,14 @@
     "reason": [
       "Progress can change many times between meaningful updates. The numeric bar takes each tick. A separate status region describes milestones. The same action remains available for retry, so a keyboard user can continue in place.",
       "تتغير النسبة مرات كثيرة بين الأحداث المهمة. يتابع شريط التقدم كل زيادة، بينما تصف منطقة الحالة المحطات الرئيسية. يظل زر الإجراء نفسه متاحًا لإعادة المحاولة من موضع التركيز الحالي."
+    ],
+    "shortTitle": [
+      "Retry without losing focus",
+      "إعادة المحاولة دون فقدان التركيز"
+    ],
+    "summary": [
+      "Pause a simulated upload at 60% and retry from the keyboard. Inspect progress updates, status messages and the single-delivery check.",
+      "أوقف رفعًا تجريبيًا عند 60٪ ثم أعد المحاولة بلوحة المفاتيح. راجع رسائل الحالة وتحديثات التقدم والتحقق من التسليم مرة واحدة."
     ]
   },
   {
@@ -1693,6 +1781,14 @@
     "reason": [
       "The grid prefers a 25em column, capped at the available width. Narrow windows can collapse to one column even when text is enlarged. The focus and receipt checks make sure a usable action survives the rearrangement.",
       "تفضّل الشبكة عمودًا بعرض 25em بحد أقصى يساوي المساحة المتاحة. يمكن أن يتحول التخطيط إلى عمود واحد مع تكبير النص. يختبر المثال الوصول إلى الإيصال وبقاء التركيز ظاهرًا."
+    ],
+    "shortTitle": [
+      "Order details at 400% zoom",
+      "تفاصيل الطلب عند تكبير 400٪"
+    ],
+    "summary": [
+      "Find a $124 total and download a receipt at high zoom. See the actual Chromium viewport measurements and forced-colors emulation.",
+      "اعثر على مبلغ 124 دولارًا ونزّل الإيصال مع تكبير الصفحة. راجع قياسات مساحة العرض الفعلية في Chromium ومحاكاة الألوان المفروضة."
     ]
   }
 ]

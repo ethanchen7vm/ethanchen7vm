@@ -46,12 +46,12 @@ export function meta(cases, slug = '', ar = false) {
   if (slug && !c) throw Error('Unknown project ' + slug)
   return {
     title: c
-      ? c.product + ' · ' + c.title[ix] + ' | VerisMetric'
+      ? c.product + ' · ' + c.shortTitle[ix] + ' | VerisMetric'
       : ar
         ? 'أعمال هندسية تفاعلية من إيثان | VerisMetric'
         : '12 interactive engineering case studies | Ethan at VerisMetric',
     description: c
-      ? c.ask[ix]
+      ? c.summary[ix]
       : ar
         ? `استكشف ${cases.length} مثالًا عمليًا للواجهات العربية وإصلاح التطبيقات وإمكانية الوصول. جرّب العروض وراجع الكود والاختبارات و${total} لقطة مشروحة.`
         : `Explore ${cases.length} working examples of Arabic RTL, AI app repair and accessibility. Try each demo, inspect the code and follow ${total} annotated screenshots.`,
@@ -197,7 +197,7 @@ export function render({ cases, slug = '', ar = false, site = false, section = '
         <div class="vb-toolbar">
           <span class="vb-position" dir="ltr"><b data-pos>01</b> <span>/ ${id(c.frames.length)}</span></span>
           <div class="vb-controls vb-js">
-            <button type="button" data-compare aria-pressed="false">${icon('compare')} ${t('Compare', 'قارن')}</button>
+            <button id="compare" type="button" data-compare aria-pressed="false">${icon('compare')} ${t('Compare', 'قارن')}</button>
             <button type="button" data-back aria-label="${t('Previous screen', 'اللقطة السابقة')}">${icon('prev')}</button>
             <button type="button" data-forward aria-label="${t('Next screen', 'اللقطة التالية')}">${icon('next')}</button>
           </div>
@@ -225,7 +225,7 @@ export function render({ cases, slug = '', ar = false, site = false, section = '
           <a data-raw href="${media(c, first)}" aria-label="${t('Open original image', 'افتح الصورة الأصلية')}">${icon('out')}</a>
           <button type="button" data-close autofocus aria-label="${labelClose}">${icon('close')}</button>
         </div>
-        <div class="vb-canvas" tabindex="0" role="region" aria-label="${t('Screenshot', 'لقطة الشاشة')}" dir="ltr"><img alt=""></div>
+        <div class="vb-canvas" tabindex="0" role="region" aria-label="${t('Screenshot', 'لقطة الشاشة')}" dir="ltr"><img src="${media(c, first)}" alt="${v(first.caption)}"></div>
         <div class="vb-modal-bottom"><button type="button" data-back aria-label="${t('Previous screen', 'اللقطة السابقة')}">${icon('prev')}</button>
           <p role="status"></p><button type="button" data-forward aria-label="${t('Next screen', 'اللقطة التالية')}">${icon('next')}</button></div>
       </dialog>

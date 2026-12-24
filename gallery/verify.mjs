@@ -45,6 +45,8 @@ for (const ar of [false, true]) {
     test('Static links, language, metadata and content for ' + url, async () => {
       const file = new URL(url.slice(prefix.length) + 'index.html', dist)
       const html = await readFile(file, 'utf8')
+      assert.ok(html.match(/<title>([^<]+)<\/title>/)[1].length <= 62)
+      assert.ok(html.match(/<meta name="description" content="([^"]+)"/)[1].length <= 160)
       assert.ok(html.includes(ar ? '<html lang="ar" dir="rtl">' : '<html lang="en" dir="ltr">'))
       assert.equal((html.match(/<h1>/g) || []).length, 1)
       assert.ok(html.includes('rel="canonical" href="' + origin + url + '"'))
